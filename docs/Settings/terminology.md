@@ -15,19 +15,15 @@ The Terminology module gives a user the ability to change certain labels around 
 In this module you can view the raw name and change the "friendly" name.
 
 The changes apply in the following areas:
-[block:api-header]
-{
-  "title": "Labels"
-}
-[/block]
-Booking labels
-Client labels
-Quote labels
-Booking list labels
+
+## Labels
+
+Booking labels\
+Client labels\
+Quote labels\
+Booking list labels\
 Quote list labels
-[block:api-header]
-{
-  "title": "Tags"
-}
-[/block]
+
+## Tags
+
 Segmentation tags

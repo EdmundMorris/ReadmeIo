@@ -10,13 +10,77 @@ metadata:
 next:
   description: ''
 ---
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"association\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"owner\" : {\n          \"type\" : \"string\"\n        },\n        \"ownerId\" : {\n          \"type\" : \"objectId\"\n        },\n        \"organisation\" : {\n          \"type\" : \"string\"\n        },\n        \"organisationId\" : {\n          \"type\" : \"objectId\"\n        }\n      }\n    },\n    \"_id\" : {\n      \"type\" : \"objectId\"\n    },\n    \"type\" : {\n      \"type\" : \"string\"\n    },\n    \"created\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"modified\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"context\" : {\n      \"type\" : \"string\"\n    },\n    \"details\" : {\n      \"type\" : \"object\"\n    },\n    \"tags\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"key\" : {\n            \"type\" : \"string\"\n          },\n          \"values\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"any\"\n            }\n          }\n        }\n      }\n    },\n    \"visitorId\" : {\n      \"type\" : \"number\"\n    },\n    \"ip\" : {\n      \"type\" : \"string\"\n    },\n    \"userAgent\" : {\n      \"type\" : \"string\"\n    },\n    \"sessionId\" : {\n      \"type\" : \"string\"\n    },\n    \"url\" : {\n      \"type\" : \"string\"\n    }\n  }\n}\n",
-      "language": "json"
+  "type" : "object",
+  "properties" : {
+    "association" : {
+      "type" : "object",
+      "properties" : {
+        "owner" : {
+          "type" : "string"
+        },
+        "ownerId" : {
+          "type" : "objectId"
+        },
+        "organisation" : {
+          "type" : "string"
+        },
+        "organisationId" : {
+          "type" : "objectId"
+        }
+      }
+    },
+    "_id" : {
+      "type" : "objectId"
+    },
+    "type" : {
+      "type" : "string"
+    },
+    "created" : {
+      "type" : "timestamp-millis"
+    },
+    "modified" : {
+      "type" : "timestamp-millis"
+    },
+    "context" : {
+      "type" : "string"
+    },
+    "details" : {
+      "type" : "object"
+    },
+    "tags" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "key" : {
+            "type" : "string"
+          },
+          "values" : {
+            "type" : "array",
+            "items" : {
+              "type" : "any"
+            }
+          }
+        }
+      }
+    },
+    "visitorId" : {
+      "type" : "number"
+    },
+    "ip" : {
+      "type" : "string"
+    },
+    "userAgent" : {
+      "type" : "string"
+    },
+    "sessionId" : {
+      "type" : "string"
+    },
+    "url" : {
+      "type" : "string"
     }
-  ]
+  }
 }
-[/block]
+```

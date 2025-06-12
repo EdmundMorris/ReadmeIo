@@ -21,59 +21,150 @@ Custom merge allows you to input two ID’s from visitors you want to compare. I
 This is how the similarity score works in the duplication screens.
 
 For each property on the client, there is a row with a left column (the value only on client A), a common column (values shared by both client A and B) and a right column (values only on client B). For example, two visitors each with a unique and a shared email address would end up as:
-[block:parameters]
-{
-  "data": {
-    "h-0": "Left",
-    "h-1": "Common",
-    "h-2": "Right",
-    "0-0": "a@example.com",
-    "0-1": "shared@example.com",
-    "0-2": "b@example.com"
-  },
-  "cols": 3,
-  "rows": 1
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Left
+      </th>
+
+      <th>
+        Common
+      </th>
+
+      <th>
+        Right
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        [a@example.com](mailto:a@example.com)
+      </td>
+
+      <td>
+        [shared@example.com](mailto:shared@example.com)
+      </td>
+
+      <td>
+        [b@example.com](mailto:b@example.com)
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 Each of these rows also has a 'similarity' score, which is simply 1 if both the left and right columns are empty, or 0 if they are not. For example:
-[block:parameters]
-{
-  "data": {
-    "h-0": "Field",
-    "h-1": "Left",
-    "h-2": "Common",
-    "h-3": "Right",
-    "h-4": "Score",
-    "0-0": "Email address",
-    "0-1": "a@example.com",
-    "0-2": "shared@example.com",
-    "0-3": "b@example.com",
-    "0-4": "0",
-    "1-0": "Telephone",
-    "1-2": "03300432731",
-    "1-4": "1",
-    "2-0": "Address",
-    "2-1": "123 Fakestreet",
-    "2-3": "123 Fakestreet",
-    "2-4": "0"
-  },
-  "cols": 5,
-  "rows": 3
-}
-[/block]
+
+<Table align={["left","left","left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Field
+      </th>
+
+      <th>
+        Left
+      </th>
+
+      <th>
+        Common
+      </th>
+
+      <th>
+        Right
+      </th>
+
+      <th>
+        Score
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Email address
+      </td>
+
+      <td>
+        [a@example.com](mailto:a@example.com)
+      </td>
+
+      <td>
+        [shared@example.com](mailto:shared@example.com)
+      </td>
+
+      <td>
+        [b@example.com](mailto:b@example.com)
+      </td>
+
+      <td>
+        0
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Telephone
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+        03300432731
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+        1
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address
+      </td>
+
+      <td>
+        123 Fakestreet
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+        123 Fakestreet
+      </td>
+
+      <td>
+        0
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 The overall similarity score is then the mean average of each row's score.
 
 We add a row for each of the following properties on the client:
-- name
-- title
-- dateOfBirth
-- gender
-- envelope
-- salutation
-- postal addresses
-- email addresses
-- phone numbers
-- fax numbers
-- assignees
-- custom fields (tl client ref., crm ref., etc.)
+
+* name
+* title
+* dateOfBirth
+* gender
+* envelope
+* salutation
+* postal addresses
+* email addresses
+* phone numbers
+* fax numbers
+* assignees
+* custom fields (tl client ref., crm ref., etc.)

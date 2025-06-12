@@ -13,82 +13,397 @@ next:
 ## Retail Branches
 
 This will import branches for use across the system.
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Code",
-    "1-0": "Name",
-    "0-2": "Branch Code",
-    "1-2": "Branch Name",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "10-1": "Text",
-    "2-0": "Email",
-    "3-0": "Phone",
-    "4-0": "Address 1",
-    "5-0": "Address 2",
-    "6-0": "Address 3",
-    "7-0": "City",
-    "8-0": "County/Province",
-    "9-0": "ZIP/Postcode",
-    "10-0": "Country"
-  },
-  "cols": 3,
-  "rows": 11
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th style={{ textAlign: "left" }}>
+        Header
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Type
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Code
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Branch Code
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Name
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Branch Name
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Email
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Phone
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address 1
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address 2
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address 3
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        City
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        County/Province
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        ZIP/Postcode
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Country
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## Suppliers
 
 This will allow you to import supplier details.
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Code",
-    "1-0": "Name",
-    "2-0": "Email",
-    "3-0": "Phone",
-    "4-0": "Comments",
-    "5-0": "Date Registered",
-    "6-0": "Point of Contact",
-    "7-0": "Address 1",
-    "8-0": "Address 2",
-    "9-0": "Address 3",
-    "10-0": "City",
-    "11-0": "County/Province",
-    "12-0": "ZIP/Postcode",
-    "13-0": "Country",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "10-1": "Text",
-    "11-1": "Text",
-    "12-1": "Text",
-    "13-1": "Text",
-    "0-2": "Supplier Code",
-    "1-2": "Supplier Name",
-    "5-1": "Date"
-  },
-  "cols": 3,
-  "rows": 14
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Code
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Supplier Code
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Supplier Name
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Email
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Phone
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comments
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Date Registered
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Point of Contact
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address 1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address 2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address 3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        County/Province
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZIP/Postcode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>

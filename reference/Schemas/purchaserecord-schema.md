@@ -10,13 +10,44 @@ metadata:
 next:
   description: ''
 ---
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n    \"id\": \"urn:jsonschema:models:PurchaseRecord\",\n    \"properties\": {\n        \"category\": {\n            \"type\": \"string\"\n        },\n        \"cost\": {\n            \"type\": \"number\"\n        },\n        \"dateTime\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"discountReason\": {\n            \"type\": \"string\"\n        },\n        \"discountValue\": {\n            \"type\": \"number\"\n        },\n        \"margin\": {\n            \"type\": \"number\"\n        },\n        \"nominalCode\": {\n            \"type\": \"string\"\n        },\n        \"notes\": {\n            \"type\": \"string\"\n        },\n        \"price\": {\n            \"type\": \"number\"\n        },\n        \"productName\": {\n            \"type\": \"string\"\n        },\n        \"quantity\": {\n            \"type\": \"integer\"\n        }\n    },\n    \"type\": \"object\"\n}",
-      "language": "json"
-    }
-  ]
+    "id": "urn:jsonschema:models:PurchaseRecord",
+    "properties": {
+        "category": {
+            "type": "string"
+        },
+        "cost": {
+            "type": "number"
+        },
+        "dateTime": {
+            "type": "timestamp-millis"
+        },
+        "discountReason": {
+            "type": "string"
+        },
+        "discountValue": {
+            "type": "number"
+        },
+        "margin": {
+            "type": "number"
+        },
+        "nominalCode": {
+            "type": "string"
+        },
+        "notes": {
+            "type": "string"
+        },
+        "price": {
+            "type": "number"
+        },
+        "productName": {
+            "type": "string"
+        },
+        "quantity": {
+            "type": "integer"
+        }
+    },
+    "type": "object"
 }
-[/block]
+```

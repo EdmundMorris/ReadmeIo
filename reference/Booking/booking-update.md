@@ -18,7 +18,7 @@ next:
 ---
 ### Date Format
 
-Date formats used for updating bookings are in Epoch Millis format. To convert your date to epoch millis for the purposes of testing the api below, visit https://www.epochconverter.com/. 
+Date formats used for updating bookings are in Epoch Millis format. To convert your date to epoch millis for the purposes of testing the api below, visit [https://www.epochconverter.com/](https://www.epochconverter.com/). 
 
-For example:
+For example:\
 18th of October 2022 12:00 A,M. corresponds to 1666051200000 in epoch millis format.

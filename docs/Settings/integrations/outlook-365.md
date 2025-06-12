@@ -10,9 +10,4 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "danger",
-  "body": "Outlook guide in progress"
-}
-[/block]
+> ❗️ Outlook guide in progress

@@ -16,8 +16,4 @@ This allows you to create a dynamic single view of the customer across all chann
 
 Our versatile CRM has the ability to add external integrations for email, phone and other systems. It also enables complete complaint management, email campaigns and machine learning based target list to power email marketing and outbound calling. 
 
-[block:api-header]
-{
-  "title": ""
-}
-[/block]
+##

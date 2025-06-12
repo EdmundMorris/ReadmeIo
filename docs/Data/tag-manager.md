@@ -13,30 +13,31 @@ next:
 The Tag Manager can be used to define tag key:values for use in the the Preferences section on a client record. There are a number of reserved tags/groups which are used in Holistic but other than that, the tags are free-form.
 
 To define a tag click “Create new tags” and here you can add:
-  * Group - optional field for grouping key:value tags together
-  * Key - the tag name
-  * Format - date/alphanumeric/number
-  * Value - values for the tag
-[block:api-header]
-{
-  "title": "Reserved Tags"
-}
-[/block]
+
+* Group - optional field for grouping key:value tags together
+* Key - the tag name
+* Format - date/alphanumeric/number
+* Value - values for the tag
+
+## Reserved Tags
+
 There are a number of reserved tags/groups which are used in Holistic defined below
 
 ### Reserved Groups
-  * Holiday Types - used in the client profile preferences section
-  * Holiday Preferences - used in the client profile preferences section
-  * Lifestyle - used in the client profile preferences section
-  * Agency -  - used in the client profile preferences section
+
+* Holiday Types - used in the client profile preferences section
+* Holiday Preferences - used in the client profile preferences section
+* Lifestyle - used in the client profile preferences section
+* Agency -  - used in the client profile preferences section
 
 ### Reserved Keys
-  * default - used in Personalise - shows this item of content if there are not enough items matched to a visitor
-  * mandatory - used in Personalise - will override recommendations with this item of content 
-  * validFrom - used in Personalise - will activate an inactive piece of content on this date
-  * validTo - used in Personalise - will deactivate an active piece of content on this date
-  * showAll - used in Personalise - add one of the values as described below
-      * true - shows an item of content in all recommendations indefinitely
-      * *number* - shows an item of content in all recommendations x number of times before deactivating it
-  * altText - tag used on images or HTML to provide altText
-  * taskTypes - used in the Tasks section of Holistic to define the values in the Task Type section
+
+* default - used in Personalise - shows this item of content if there are not enough items matched to a visitor
+* mandatory - used in Personalise - will override recommendations with this item of content 
+* validFrom - used in Personalise - will activate an inactive piece of content on this date
+* validTo - used in Personalise - will deactivate an active piece of content on this date
+* showAll - used in Personalise - add one of the values as described below
+  * true - shows an item of content in all recommendations indefinitely
+  * *number* - shows an item of content in all recommendations x number of times before deactivating it
+* altText - tag used on images or HTML to provide altText
+* taskTypes - used in the Tasks section of Holistic to define the values in the Task Type section

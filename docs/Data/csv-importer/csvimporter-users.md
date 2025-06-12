@@ -10,73 +10,250 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "warning",
-  "body": "Please read CSV Importer parent page for important information"
-}
-[/block]
+> 🚧 Please read CSV Importer parent page for important information
+
 ## Users
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "1-0": "UserEmail",
-    "2-0": "fullName",
-    "3-0": "Primary",
-    "4-0": "roles",
-    "5-0": "settings",
-    "6-0": "password",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "3-1": "Boolean",
-    "0-2": "A way of describing a user uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1_1, sourcename2_1",
-    "3-2": "True / False",
-    "4-2": "role1 role2 role3",
-    "5-2": "Used to set any further settings on the user (not roles):\nsomeValue:hi someOtherValue:ho"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th style={{ textAlign: "left" }}>
+        Header
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Type
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Unique
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        A way of describing a user uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1\_1, sourcename2\_1
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        UserEmail
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        fullName
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Primary
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Boolean
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        True / False
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        roles
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        role1 role2 role3
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        settings
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Used to set any further settings on the user (not roles):\
+        someValue:hi someOtherValue:ho
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        password
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## Targets
 
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "User Email",
-    "0-1": "String",
-    "1-0": "Month",
-    "2-0": "Year",
-    "3-0": "Revenue",
-    "4-0": "Revenue Stretch",
-    "5-0": "Profit",
-    "6-0": "Profit Stretch",
-    "1-1": "Number",
-    "2-1": "Number",
-    "3-1": "Decimal",
-    "4-1": "Decimal",
-    "5-1": "Decimal",
-    "6-1": "Decimal",
-    "0-2": "Email the user use to login to CRM",
-    "1-2": "Numerical representation of the calendar months eg: 01/ 1 for January",
-    "2-2": "Calendar year \neg: 2019",
-    "3-2": "Expected  Revenue for the user per month\neg: 20.5",
-    "4-2": "Revenue stretch for the user per month\neg: 30.5",
-    "5-2": "Expected Profit for the user per month\neg: 40.10",
-    "6-2": "Expected Profit Stretch for the user per month\neg: 50.10"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        User Email
+      </td>
+
+      <td>
+        String
+      </td>
+
+      <td>
+        Email the user use to login to CRM
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Month
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Numerical representation of the calendar months eg: 01/ 1 for January
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Year
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Calendar year\
+        eg: 2019
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Revenue
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected  Revenue for the user per month\
+        eg: 20.5
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Revenue Stretch
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Revenue stretch for the user per month\
+        eg: 30.5
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Profit
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected Profit for the user per month\
+        eg: 40.10
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Profit Stretch
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected Profit Stretch for the user per month\
+        eg: 50.10
+      </td>
+    </tr>
+  </tbody>
+</Table>

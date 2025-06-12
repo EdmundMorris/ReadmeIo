@@ -10,11 +10,8 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Complaints"
-}
-[/block]
+## Complaints
+
 ### Index Settings
 
 Control over which items appear in the list view.
@@ -31,14 +28,12 @@ Area to define which fields are visible/hidden and mandatory on complaints
 
 Used to manage stages on complaints
 
-  * Stages enabled - Yes will enable stages
-  * Number of stages (between 3 - 10)  - set the number of stages
-  * Stage x name  - name each stage 
-[block:api-header]
-{
-  "title": "Tasks"
-}
-[/block]
+* Stages enabled - Yes will enable stages
+* Number of stages (between 3 - 10)  - set the number of stages
+* Stage x name  - name each stage 
+
+## Tasks
+
 ### Index Settings
 
 Control over which items appear in the list view.
@@ -50,11 +45,9 @@ This setting is shared between complaints, enquiries and tasks
 ### Form Input Configuration
 
 Area to define which fields are visible/hidden and mandatory on tasks
-[block:api-header]
-{
-  "title": "Branches"
-}
-[/block]
+
+## Branches
+
 ### Form Input Configuration
 
 Area to define which fields are visible/hidden and mandatory on branches

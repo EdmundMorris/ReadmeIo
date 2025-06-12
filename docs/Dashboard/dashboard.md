@@ -10,22 +10,9 @@ metadata:
 next:
   description: ''
 ---
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/1137fb2-Getting_Started_-_Dashboard.jpg",
-        "Getting Started - Dashboard.jpg",
-        3840
-      ],
-      "align": "center",
-      "sizing": "100",
-      "caption": "Getting started - dashboard"
-    }
-  ]
-}
-[/block]
+<Image title="Getting Started - Dashboard.jpg" alt={3840} align="center" width="100%" src="https://files.readme.io/1137fb2-Getting_Started_-_Dashboard.jpg">
+  Getting started - dashboard
+</Image>
 
 When you first log into CRM you are presented with your dashboard displaying various widgets.
 
@@ -61,12 +48,12 @@ External links allows you to navigate easily from the CRM to any external links 
 
 When adding an external link the user inputs the
 
-- Name
-- URL
-- Brand
-- Level (leader or member) - this will show only leader links to a user who is the leader of any team, and member links to any user who is the member of any team
-- Order - the order which the link is shown, 1 being first
-- Colour 
+* Name
+* URL
+* Brand
+* Level (leader or member) - this will show only leader links to a user who is the leader of any team, and member links to any user who is the member of any team
+* Order - the order which the link is shown, 1 being first
+* Colour 
 
 ## Internal Links
 
@@ -74,12 +61,12 @@ Internal links allow you to navigate easily from the CRM to any links you wish t
 
 When adding a link the user inputs the:
 
-- Name
-- URL
-- Brand
-- Level (leader or member) - this will show only leader links to a user who is the leader of any team, and member links to any user who is the member of any team
-- Order - the order which the link is shown, 1 being first
-- Colour 
+* Name
+* URL
+* Brand
+* Level (leader or member) - this will show only leader links to a user who is the leader of any team, and member links to any user who is the member of any team
+* Order - the order which the link is shown, 1 being first
+* Colour 
 
 ## Segments
 
@@ -97,27 +84,27 @@ The figures show all confirmed and amended bookings.
 
 Depending on permissions you can view the graphs at Business, Team or User level. 
 
-- Business level displays figures for all users added together.
-- Team level displays figures for all users in that team added together.
-- User level displays performance graphs relevant to individual users. 
+* Business level displays figures for all users added together.
+* Team level displays figures for all users in that team added together.
+* User level displays performance graphs relevant to individual users. 
 
 Users with the ‘Admin’ role have permissions to view the graphs at 
 
-- Business level 
-- Team level
-- User level
+* Business level 
+* Team level
+* User level
 
 Users who are a team leader can view the Performance graphs at 
 
-- Team level for all teams that you lead
-- User level for all users who are members of a team you lead, including yourself
+* Team level for all teams that you lead
+* User level for all users who are members of a team you lead, including yourself
 
 If you do not have the above permissions you will only see performance graphs relating to yourself. 
 
 When a user logs into CRM the dashboard will default display the ‘highest level’ view of the graphs first. For example someone with Admin permission will see the business view of the permissions graphs when they log in. Someone who is a team leader will see firstly team view of the team they lead.
 
-> 📘 
-> 
+> 📘
+>
 > Please note the graph is cached for 1 hour
 
 ## Agent Performance

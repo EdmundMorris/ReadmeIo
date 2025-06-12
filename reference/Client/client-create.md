@@ -15,9 +15,4 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Note that the response contains fields like `_id`, `longId` `personaliseCookie` and `association` which are not present in the request"
-}
-[/block]
+> 📘 Note that the response contains fields like `_id`, `longId` `personaliseCookie` and `association` which are not present in the request

@@ -10,21 +10,1265 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n    \"id\": \"urn:jsonschema:models:booking:Quote\",\n    \"properties\": {\n        \"abta\": {\n            \"type\": \"string\"\n        },\n        \"accommodation\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Accommodation\",\n                \"properties\": {\n                    \"address\": {\n                        \"$ref\": \"urn:jsonschema:tracking:models:Address\",\n                        \"type\": \"object\"\n                    },\n                    \"associatedExtraIds\": {\n                        \"items\": {\n                            \"type\": \"integer\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"boardBasis\": {\n                        \"type\": \"string\"\n                    },\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"guaranteeCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"marketCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"name\": {\n                        \"type\": \"string\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"rateCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"rateCodeFlags\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"resort\": {\n                        \"type\": \"string\"\n                    },\n                    \"room\": {\n                        \"type\": \"string\"\n                    },\n                    \"rooms\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:Rooms\",\n                            \"properties\": {\n                                \"code\": {\n                                    \"type\": \"string\"\n                                },\n                                \"name\": {\n                                    \"type\": \"string\"\n                                },\n                                \"number\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplements\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"supplier\": {\n                        \"id\": \"urn:jsonschema:models:Supplier\",\n                        \"properties\": {\n                            \"addresses\": {\n                                \"items\": {\n                                    \"$ref\": \"urn:jsonschema:tracking:models:TypedAddress\",\n                                    \"type\": \"object\"\n                                },\n                                \"type\": \"array\"\n                            },\n                            \"association\": {\n                                \"$ref\": \"urn:jsonschema:models:Association\",\n                                \"type\": \"object\"\n                            },\n                            \"code\": {\n                                \"type\": \"string\"\n                            },\n                            \"comments\": {\n                                \"type\": \"string\"\n                            },\n                            \"dateRegistered\": {\n                                \"type\": \"timestamp-millis\"\n                            },\n                            \"emailAddress\": {\n                                \"items\": {\n                                    \"$ref\": \"urn:jsonschema:tracking:models:EmailAddress\",\n                                    \"type\": \"object\"\n                                },\n                                \"type\": \"array\"\n                            },\n                            \"groups\": {\n                                \"items\": {\n                                    \"type\": \"string\"\n                                },\n                                \"type\": \"array\"\n                            },\n                            \"id\": {\n                                \"type\": \"objectId\"\n                            },\n                            \"imported\": {\n                                \"type\": \"boolean\"\n                            },\n                            \"name\": {\n                                \"type\": \"string\"\n                            },\n                            \"phone\": {\n                                \"items\": {\n                                    \"$ref\": \"urn:jsonschema:tracking:models:TelephoneNumber\",\n                                    \"type\": \"object\"\n                                },\n                                \"type\": \"array\"\n                            },\n                            \"pointOfContact\": {\n                                \"type\": \"string\"\n                            }\n                        },\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"type\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"address\": {\n            \"id\": \"urn:jsonschema:tracking:models:Address\",\n            \"properties\": {\n                \"address1\": {\n                    \"type\": \"string\"\n                },\n                \"address2\": {\n                    \"type\": \"string\"\n                },\n                \"address3\": {\n                    \"type\": \"string\"\n                },\n                \"city\": {\n                    \"type\": \"string\"\n                },\n                \"country\": {\n                    \"type\": \"string\"\n                },\n                \"countyProvince\": {\n                    \"type\": \"string\"\n                },\n                \"point\": {\n                    \"id\": \"urn:jsonschema:tracking:models:Address:Point\",\n                    \"properties\": {\n                        \"latitude\": {\n                            \"type\": \"number\"\n                        },\n                        \"longitude\": {\n                            \"type\": \"number\"\n                        }\n                    },\n                    \"type\": \"object\"\n                },\n                \"zipOrPostcode\": {\n                    \"type\": \"string\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"association\": {\n            \"id\": \"urn:jsonschema:models:Association\",\n            \"properties\": {\n                \"organisation\": {\n                    \"type\": \"string\"\n                },\n                \"organisationId\": {\n                    \"type\": \"objectId\"\n                },\n                \"owner\": {\n                    \"type\": \"string\"\n                },\n                \"ownerId\": {\n                    \"type\": \"objectId\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"author\": {\n            \"type\": \"objectId\"\n        },\n        \"carHires\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:CarHire\",\n                \"properties\": {\n                    \"carGroup\": {\n                        \"type\": \"string\"\n                    },\n                    \"comment\": {\n                        \"type\": \"string\"\n                    },\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"dropOff\": {\n                        \"type\": \"string\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"leadDriverPassengerID\": {\n                        \"type\": \"string\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"operatorCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"operatorName\": {\n                        \"type\": \"string\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"pickUp\": {\n                        \"type\": \"string\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"vehicleDescription\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"childQuoteReferences\": {\n            \"items\": {\n                \"type\": \"string\"\n            },\n            \"type\": \"array\"\n        },\n        \"coaches\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Coach\",\n                \"properties\": {\n                    \"allocation\": {\n                        \"additionalProperties\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"object\"\n                    },\n                    \"code\": {\n                        \"type\": \"string\"\n                    },\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"joiningOptions\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:JoiningOption\",\n                            \"properties\": {\n                                \"direction\": {\n                                    \"enum\": [\n                                        \"OUTBOUND\",\n                                        \"INBOUND\"\n                                    ],\n                                    \"type\": \"string\"\n                                },\n                                \"fromCode\": {\n                                    \"type\": \"string\"\n                                },\n                                \"fromName\": {\n                                    \"type\": \"string\"\n                                },\n                                \"passengers\": {\n                                    \"items\": {\n                                        \"type\": \"string\"\n                                    },\n                                    \"type\": \"array\"\n                                },\n                                \"pickUpDropOffTime\": {\n                                    \"type\": \"string\"\n                                },\n                                \"toCode\": {\n                                    \"type\": \"string\"\n                                },\n                                \"toName\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"name\": {\n                        \"type\": \"string\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"cost\": {\n            \"type\": \"number\"\n        },\n        \"created\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"cruises\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Cruise\",\n                \"properties\": {\n                    \"cabins\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:CruiseCabin\",\n                            \"properties\": {\n                                \"bedConfiguration\": {\n                                    \"type\": \"string\"\n                                },\n                                \"comments\": {\n                                    \"type\": \"string\"\n                                },\n                                \"grade\": {\n                                    \"type\": \"string\"\n                                },\n                                \"gradeName\": {\n                                    \"type\": \"string\"\n                                },\n                                \"id\": {\n                                    \"type\": \"string\"\n                                },\n                                \"name\": {\n                                    \"type\": \"string\"\n                                },\n                                \"passengersIds\": {\n                                    \"items\": {\n                                        \"type\": \"string\"\n                                    },\n                                    \"type\": \"array\"\n                                },\n                                \"prePaidGratuity\": {\n                                    \"type\": \"boolean\"\n                                },\n                                \"prePaidGratuityCurrency\": {\n                                    \"type\": \"string\"\n                                },\n                                \"prePaidGratuityValue\": {\n                                    \"type\": \"number\"\n                                },\n                                \"sitting\": {\n                                    \"type\": \"string\"\n                                },\n                                \"tableSize\": {\n                                    \"type\": \"integer\"\n                                },\n                                \"type\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"cruiseCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"cruiseLine\": {\n                        \"type\": \"string\"\n                    },\n                    \"cruiseLineBookingRef\": {\n                        \"type\": \"string\"\n                    },\n                    \"cruiseType\": {\n                        \"type\": \"string\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"duration\": {\n                        \"type\": \"integer\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"endPort\": {\n                        \"type\": \"string\"\n                    },\n                    \"extrasComment\": {\n                        \"type\": \"string\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"fareCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"fareCodeName\": {\n                        \"type\": \"string\"\n                    },\n                    \"flightInclusive\": {\n                        \"type\": \"boolean\"\n                    },\n                    \"flightInclusiveAirport\": {\n                        \"type\": \"string\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"itinerary\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:CruiseItineraryItem\",\n                            \"properties\": {\n                                \"arrivalDateTime\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"dayNumber\": {\n                                    \"type\": \"integer\"\n                                },\n                                \"departureDateTime\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"port\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"itineraryName\": {\n                        \"type\": \"string\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"packaged\": {\n                        \"type\": \"boolean\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"region\": {\n                        \"type\": \"string\"\n                    },\n                    \"shipName\": {\n                        \"type\": \"string\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"startPort\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"currency\": {\n            \"type\": \"string\"\n        },\n        \"customFields\": {\n            \"additionalProperties\": {\n                \"$ref\": \"urn:jsonschema:tracking:models:CustomValue\",\n                \"type\": \"object\"\n            },\n            \"type\": \"object\"\n        },\n        \"duration\": {\n            \"type\": \"integer\"\n        },\n        \"enquiryId\": {\n            \"type\": \"objectId\"\n        },\n        \"extras\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Extra\",\n                \"properties\": {\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"name\": {\n                        \"type\": \"string\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"type\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"flights\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Flight\",\n                \"properties\": {\n                    \"airlineLocatorCodes\": {\n                        \"type\": \"string\"\n                    },\n                    \"bookingClass\": {\n                        \"type\": \"string\"\n                    },\n                    \"componentPassengers\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:ComponentPassenger\",\n                            \"properties\": {\n                                \"cost\": {\n                                    \"type\": \"number\"\n                                },\n                                \"fare\": {\n                                    \"type\": \"number\"\n                                },\n                                \"fareType\": {\n                                    \"type\": \"string\"\n                                },\n                                \"id\": {\n                                    \"type\": \"string\"\n                                },\n                                \"margin\": {\n                                    \"type\": \"number\"\n                                },\n                                \"price\": {\n                                    \"type\": \"number\"\n                                },\n                                \"tax\": {\n                                    \"type\": \"number\"\n                                },\n                                \"ticketNumber\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"gdsLocatorCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"legs\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:FlightLeg\",\n                            \"properties\": {\n                                \"id\": {\n                                    \"type\": \"string\"\n                                },\n                                \"segments\": {\n                                    \"items\": {\n                                        \"id\": \"urn:jsonschema:models:booking:FlightSegment\",\n                                        \"properties\": {\n                                            \"airline\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"arrivalAirport\": {\n                                                \"$ref\": \"urn:jsonschema:models:booking:Company\",\n                                                \"type\": \"object\"\n                                            },\n                                            \"arrivalDate\": {\n                                                \"type\": \"timestamp-millis\"\n                                            },\n                                            \"arrivalTerminal\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"checkinDate\": {\n                                                \"type\": \"timestamp-millis\"\n                                            },\n                                            \"departureAirport\": {\n                                                \"id\": \"urn:jsonschema:models:booking:Company\",\n                                                \"properties\": {\n                                                    \"code\": {\n                                                        \"type\": \"string\"\n                                                    },\n                                                    \"name\": {\n                                                        \"type\": \"string\"\n                                                    }\n                                                },\n                                                \"type\": \"object\"\n                                            },\n                                            \"departureDate\": {\n                                                \"type\": \"timestamp-millis\"\n                                            },\n                                            \"departureTerminal\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"direction\": {\n                                                \"enum\": [\n                                                    \"OUTBOUND\",\n                                                    \"INBOUND\"\n                                                ],\n                                                \"type\": \"string\"\n                                            },\n                                            \"flightNumber\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"id\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"operatingAirline\": {\n                                                \"type\": \"string\"\n                                            },\n                                            \"segmentPassengers\": {\n                                                \"items\": {\n                                                    \"id\": \"urn:jsonschema:models:booking:SegmentPassenger\",\n                                                    \"properties\": {\n                                                        \"cabinType\": {\n                                                            \"type\": \"string\"\n                                                        },\n                                                        \"id\": {\n                                                            \"type\": \"string\"\n                                                        },\n                                                        \"seatNumber\": {\n                                                            \"type\": \"string\"\n                                                        }\n                                                    },\n                                                    \"type\": \"object\"\n                                                },\n                                                \"type\": \"array\"\n                                            },\n                                            \"sequenceNumber\": {\n                                                \"type\": \"integer\"\n                                            }\n                                        },\n                                        \"type\": \"object\"\n                                    },\n                                    \"type\": \"array\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"ticketNumber\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"id\": {\n            \"type\": \"objectId\"\n        },\n        \"identifiers\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:Identifier\",\n                \"properties\": {\n                    \"type\": {\n                        \"type\": \"string\"\n                    },\n                    \"value\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"imported\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"importerUnique\": {\n            \"type\": \"string\"\n        },\n        \"inbound\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"margin\": {\n            \"type\": \"number\"\n        },\n        \"masterCountry\": {\n            \"type\": \"string\"\n        },\n        \"modified\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"notes\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:Note\",\n                \"properties\": {\n                    \"attachmentDescription\": {\n                        \"type\": \"string\"\n                    },\n                    \"author\": {\n                        \"type\": \"objectId\"\n                    },\n                    \"content\": {\n                        \"type\": \"string\"\n                    },\n                    \"created\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"expires\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"id\": {\n                        \"type\": \"string\"\n                    },\n                    \"important\": {\n                        \"type\": \"boolean\"\n                    },\n                    \"previousVersions\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:BaseNote\",\n                            \"properties\": {\n                                \"author\": {\n                                    \"type\": \"objectId\"\n                                },\n                                \"content\": {\n                                    \"type\": \"string\"\n                                },\n                                \"created\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"expires\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"important\": {\n                                    \"type\": \"boolean\"\n                                },\n                                \"previousVersions\": {\n                                    \"items\": {\n                                        \"$ref\": \"urn:jsonschema:models:BaseNote\",\n                                        \"type\": \"object\"\n                                    },\n                                    \"type\": \"array\"\n                                },\n                                \"title\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"title\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"outbound\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"passengerSummary\": {\n            \"id\": \"urn:jsonschema:models:booking:PassengerSummary\",\n            \"properties\": {\n                \"adults\": {\n                    \"type\": \"integer\"\n                },\n                \"children\": {\n                    \"type\": \"integer\"\n                },\n                \"infants\": {\n                    \"type\": \"integer\"\n                },\n                \"total\": {\n                    \"type\": \"integer\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"passengers\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Passenger\",\n                \"properties\": {\n                    \"citizenship\": {\n                        \"type\": \"string\"\n                    },\n                    \"countryOfResidence\": {\n                        \"type\": \"string\"\n                    },\n                    \"dateOfBirth\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"firstName\": {\n                        \"type\": \"string\"\n                    },\n                    \"id\": {\n                        \"type\": \"string\"\n                    },\n                    \"lastName\": {\n                        \"type\": \"string\"\n                    },\n                    \"lead\": {\n                        \"type\": \"boolean\"\n                    },\n                    \"middleName\": {\n                        \"type\": \"string\"\n                    },\n                    \"passportExpiry\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"passportIssue\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"passportIssueLocation\": {\n                        \"type\": \"string\"\n                    },\n                    \"passportNumber\": {\n                        \"type\": \"string\"\n                    },\n                    \"title\": {\n                        \"type\": \"string\"\n                    },\n                    \"type\": {\n                        \"enum\": [\n                            \"ADULT\",\n                            \"CHILD\",\n                            \"INFANT\"\n                        ],\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"previousVisitor\": {\n            \"type\": \"objectId\"\n        },\n        \"price\": {\n            \"type\": \"number\"\n        },\n        \"productCode\": {\n            \"type\": \"string\"\n        },\n        \"productName\": {\n            \"type\": \"string\"\n        },\n        \"reference\": {\n            \"type\": \"string\"\n        },\n        \"retailBranch\": {\n            \"id\": \"urn:jsonschema:models:access:RetailBranch\",\n            \"properties\": {\n                \"addresses\": {\n                    \"items\": {\n                        \"$ref\": \"urn:jsonschema:tracking:models:TypedAddress\",\n                        \"type\": \"object\"\n                    },\n                    \"type\": \"array\"\n                },\n                \"association\": {\n                    \"$ref\": \"urn:jsonschema:models:Association\",\n                    \"type\": \"object\"\n                },\n                \"code\": {\n                    \"type\": \"string\"\n                },\n                \"emailAddress\": {\n                    \"items\": {\n                        \"$ref\": \"urn:jsonschema:tracking:models:EmailAddress\",\n                        \"type\": \"object\"\n                    },\n                    \"type\": \"array\"\n                },\n                \"id\": {\n                    \"type\": \"objectId\"\n                },\n                \"imported\": {\n                    \"type\": \"boolean\"\n                },\n                \"name\": {\n                    \"type\": \"string\"\n                },\n                \"phone\": {\n                    \"items\": {\n                        \"$ref\": \"urn:jsonschema:tracking:models:TelephoneNumber\",\n                        \"type\": \"object\"\n                    },\n                    \"type\": \"array\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"source\": {\n            \"type\": \"string\"\n        },\n        \"tours\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Tour\",\n                \"properties\": {\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"duration\": {\n                        \"type\": \"integer\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"pricingType\": {\n                        \"type\": \"string\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierRefNo\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"tmCode\": {\n                        \"type\": \"integer\"\n                    },\n                    \"tourCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"tourName\": {\n                        \"type\": \"string\"\n                    },\n                    \"tourTags\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:booking:TourTag\",\n                            \"properties\": {\n                                \"category\": {\n                                    \"type\": \"string\"\n                                },\n                                \"value\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"tourType\": {\n                        \"type\": \"string\"\n                    },\n                    \"toursIndId\": {\n                        \"type\": \"integer\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"transfers\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:booking:Transfer\",\n                \"properties\": {\n                    \"cost\": {\n                        \"type\": \"number\"\n                    },\n                    \"deposit\": {\n                        \"type\": \"number\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"fare\": {\n                        \"type\": \"number\"\n                    },\n                    \"id\": {\n                        \"type\": \"integer\"\n                    },\n                    \"margin\": {\n                        \"type\": \"number\"\n                    },\n                    \"passengers\": {\n                        \"items\": {\n                            \"type\": \"string\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"price\": {\n                        \"type\": \"number\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"supplierCode\": {\n                        \"type\": \"string\"\n                    },\n                    \"supplierReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"tax\": {\n                        \"type\": \"number\"\n                    },\n                    \"vehicle\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"userEditable\": {\n            \"type\": \"boolean\"\n        },\n        \"visitor\": see Client schema\n    },\n    \"type\": \"object\"\n}",
-      "language": "json"
-    }
-  ]
+    "id": "urn:jsonschema:models:booking:Quote",
+    "properties": {
+        "abta": {
+            "type": "string"
+        },
+        "accommodation": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Accommodation",
+                "properties": {
+                    "address": {
+                        "$ref": "urn:jsonschema:tracking:models:Address",
+                        "type": "object"
+                    },
+                    "associatedExtraIds": {
+                        "items": {
+                            "type": "integer"
+                        },
+                        "type": "array"
+                    },
+                    "boardBasis": {
+                        "type": "string"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "guaranteeCode": {
+                        "type": "string"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "marketCode": {
+                        "type": "string"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "rateCode": {
+                        "type": "string"
+                    },
+                    "rateCodeFlags": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "resort": {
+                        "type": "string"
+                    },
+                    "room": {
+                        "type": "string"
+                    },
+                    "rooms": {
+                        "items": {
+                            "id": "urn:jsonschema:models:Rooms",
+                            "properties": {
+                                "code": {
+                                    "type": "string"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "number": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplements": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "supplier": {
+                        "id": "urn:jsonschema:models:Supplier",
+                        "properties": {
+                            "addresses": {
+                                "items": {
+                                    "$ref": "urn:jsonschema:tracking:models:TypedAddress",
+                                    "type": "object"
+                                },
+                                "type": "array"
+                            },
+                            "association": {
+                                "$ref": "urn:jsonschema:models:Association",
+                                "type": "object"
+                            },
+                            "code": {
+                                "type": "string"
+                            },
+                            "comments": {
+                                "type": "string"
+                            },
+                            "dateRegistered": {
+                                "type": "timestamp-millis"
+                            },
+                            "emailAddress": {
+                                "items": {
+                                    "$ref": "urn:jsonschema:tracking:models:EmailAddress",
+                                    "type": "object"
+                                },
+                                "type": "array"
+                            },
+                            "groups": {
+                                "items": {
+                                    "type": "string"
+                                },
+                                "type": "array"
+                            },
+                            "id": {
+                                "type": "objectId"
+                            },
+                            "imported": {
+                                "type": "boolean"
+                            },
+                            "name": {
+                                "type": "string"
+                            },
+                            "phone": {
+                                "items": {
+                                    "$ref": "urn:jsonschema:tracking:models:TelephoneNumber",
+                                    "type": "object"
+                                },
+                                "type": "array"
+                            },
+                            "pointOfContact": {
+                                "type": "string"
+                            }
+                        },
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "type": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "address": {
+            "id": "urn:jsonschema:tracking:models:Address",
+            "properties": {
+                "address1": {
+                    "type": "string"
+                },
+                "address2": {
+                    "type": "string"
+                },
+                "address3": {
+                    "type": "string"
+                },
+                "city": {
+                    "type": "string"
+                },
+                "country": {
+                    "type": "string"
+                },
+                "countyProvince": {
+                    "type": "string"
+                },
+                "point": {
+                    "id": "urn:jsonschema:tracking:models:Address:Point",
+                    "properties": {
+                        "latitude": {
+                            "type": "number"
+                        },
+                        "longitude": {
+                            "type": "number"
+                        }
+                    },
+                    "type": "object"
+                },
+                "zipOrPostcode": {
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "association": {
+            "id": "urn:jsonschema:models:Association",
+            "properties": {
+                "organisation": {
+                    "type": "string"
+                },
+                "organisationId": {
+                    "type": "objectId"
+                },
+                "owner": {
+                    "type": "string"
+                },
+                "ownerId": {
+                    "type": "objectId"
+                }
+            },
+            "type": "object"
+        },
+        "author": {
+            "type": "objectId"
+        },
+        "carHires": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:CarHire",
+                "properties": {
+                    "carGroup": {
+                        "type": "string"
+                    },
+                    "comment": {
+                        "type": "string"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "dropOff": {
+                        "type": "string"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "leadDriverPassengerID": {
+                        "type": "string"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "operatorCode": {
+                        "type": "string"
+                    },
+                    "operatorName": {
+                        "type": "string"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "pickUp": {
+                        "type": "string"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "vehicleDescription": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "childQuoteReferences": {
+            "items": {
+                "type": "string"
+            },
+            "type": "array"
+        },
+        "coaches": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Coach",
+                "properties": {
+                    "allocation": {
+                        "additionalProperties": {
+                            "type": "string"
+                        },
+                        "type": "object"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "joiningOptions": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:JoiningOption",
+                            "properties": {
+                                "direction": {
+                                    "enum": [
+                                        "OUTBOUND",
+                                        "INBOUND"
+                                    ],
+                                    "type": "string"
+                                },
+                                "fromCode": {
+                                    "type": "string"
+                                },
+                                "fromName": {
+                                    "type": "string"
+                                },
+                                "passengers": {
+                                    "items": {
+                                        "type": "string"
+                                    },
+                                    "type": "array"
+                                },
+                                "pickUpDropOffTime": {
+                                    "type": "string"
+                                },
+                                "toCode": {
+                                    "type": "string"
+                                },
+                                "toName": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "cost": {
+            "type": "number"
+        },
+        "created": {
+            "type": "timestamp-millis"
+        },
+        "cruises": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Cruise",
+                "properties": {
+                    "cabins": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:CruiseCabin",
+                            "properties": {
+                                "bedConfiguration": {
+                                    "type": "string"
+                                },
+                                "comments": {
+                                    "type": "string"
+                                },
+                                "grade": {
+                                    "type": "string"
+                                },
+                                "gradeName": {
+                                    "type": "string"
+                                },
+                                "id": {
+                                    "type": "string"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "passengersIds": {
+                                    "items": {
+                                        "type": "string"
+                                    },
+                                    "type": "array"
+                                },
+                                "prePaidGratuity": {
+                                    "type": "boolean"
+                                },
+                                "prePaidGratuityCurrency": {
+                                    "type": "string"
+                                },
+                                "prePaidGratuityValue": {
+                                    "type": "number"
+                                },
+                                "sitting": {
+                                    "type": "string"
+                                },
+                                "tableSize": {
+                                    "type": "integer"
+                                },
+                                "type": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "cruiseCode": {
+                        "type": "string"
+                    },
+                    "cruiseLine": {
+                        "type": "string"
+                    },
+                    "cruiseLineBookingRef": {
+                        "type": "string"
+                    },
+                    "cruiseType": {
+                        "type": "string"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "duration": {
+                        "type": "integer"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "endPort": {
+                        "type": "string"
+                    },
+                    "extrasComment": {
+                        "type": "string"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "fareCode": {
+                        "type": "string"
+                    },
+                    "fareCodeName": {
+                        "type": "string"
+                    },
+                    "flightInclusive": {
+                        "type": "boolean"
+                    },
+                    "flightInclusiveAirport": {
+                        "type": "string"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "itinerary": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:CruiseItineraryItem",
+                            "properties": {
+                                "arrivalDateTime": {
+                                    "type": "timestamp-millis"
+                                },
+                                "dayNumber": {
+                                    "type": "integer"
+                                },
+                                "departureDateTime": {
+                                    "type": "timestamp-millis"
+                                },
+                                "port": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "itineraryName": {
+                        "type": "string"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "packaged": {
+                        "type": "boolean"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "region": {
+                        "type": "string"
+                    },
+                    "shipName": {
+                        "type": "string"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "startPort": {
+                        "type": "string"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "currency": {
+            "type": "string"
+        },
+        "customFields": {
+            "additionalProperties": {
+                "$ref": "urn:jsonschema:tracking:models:CustomValue",
+                "type": "object"
+            },
+            "type": "object"
+        },
+        "duration": {
+            "type": "integer"
+        },
+        "enquiryId": {
+            "type": "objectId"
+        },
+        "extras": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Extra",
+                "properties": {
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "type": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "flights": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Flight",
+                "properties": {
+                    "airlineLocatorCodes": {
+                        "type": "string"
+                    },
+                    "bookingClass": {
+                        "type": "string"
+                    },
+                    "componentPassengers": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:ComponentPassenger",
+                            "properties": {
+                                "cost": {
+                                    "type": "number"
+                                },
+                                "fare": {
+                                    "type": "number"
+                                },
+                                "fareType": {
+                                    "type": "string"
+                                },
+                                "id": {
+                                    "type": "string"
+                                },
+                                "margin": {
+                                    "type": "number"
+                                },
+                                "price": {
+                                    "type": "number"
+                                },
+                                "tax": {
+                                    "type": "number"
+                                },
+                                "ticketNumber": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "gdsLocatorCode": {
+                        "type": "string"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "legs": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:FlightLeg",
+                            "properties": {
+                                "id": {
+                                    "type": "string"
+                                },
+                                "segments": {
+                                    "items": {
+                                        "id": "urn:jsonschema:models:booking:FlightSegment",
+                                        "properties": {
+                                            "airline": {
+                                                "type": "string"
+                                            },
+                                            "arrivalAirport": {
+                                                "$ref": "urn:jsonschema:models:booking:Company",
+                                                "type": "object"
+                                            },
+                                            "arrivalDate": {
+                                                "type": "timestamp-millis"
+                                            },
+                                            "arrivalTerminal": {
+                                                "type": "string"
+                                            },
+                                            "checkinDate": {
+                                                "type": "timestamp-millis"
+                                            },
+                                            "departureAirport": {
+                                                "id": "urn:jsonschema:models:booking:Company",
+                                                "properties": {
+                                                    "code": {
+                                                        "type": "string"
+                                                    },
+                                                    "name": {
+                                                        "type": "string"
+                                                    }
+                                                },
+                                                "type": "object"
+                                            },
+                                            "departureDate": {
+                                                "type": "timestamp-millis"
+                                            },
+                                            "departureTerminal": {
+                                                "type": "string"
+                                            },
+                                            "direction": {
+                                                "enum": [
+                                                    "OUTBOUND",
+                                                    "INBOUND"
+                                                ],
+                                                "type": "string"
+                                            },
+                                            "flightNumber": {
+                                                "type": "string"
+                                            },
+                                            "id": {
+                                                "type": "string"
+                                            },
+                                            "operatingAirline": {
+                                                "type": "string"
+                                            },
+                                            "segmentPassengers": {
+                                                "items": {
+                                                    "id": "urn:jsonschema:models:booking:SegmentPassenger",
+                                                    "properties": {
+                                                        "cabinType": {
+                                                            "type": "string"
+                                                        },
+                                                        "id": {
+                                                            "type": "string"
+                                                        },
+                                                        "seatNumber": {
+                                                            "type": "string"
+                                                        }
+                                                    },
+                                                    "type": "object"
+                                                },
+                                                "type": "array"
+                                            },
+                                            "sequenceNumber": {
+                                                "type": "integer"
+                                            }
+                                        },
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "ticketNumber": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "id": {
+            "type": "objectId"
+        },
+        "identifiers": {
+            "items": {
+                "id": "urn:jsonschema:models:Identifier",
+                "properties": {
+                    "type": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "imported": {
+            "type": "timestamp-millis"
+        },
+        "importerUnique": {
+            "type": "string"
+        },
+        "inbound": {
+            "type": "timestamp-millis"
+        },
+        "margin": {
+            "type": "number"
+        },
+        "masterCountry": {
+            "type": "string"
+        },
+        "modified": {
+            "type": "timestamp-millis"
+        },
+        "notes": {
+            "items": {
+                "id": "urn:jsonschema:models:Note",
+                "properties": {
+                    "attachmentDescription": {
+                        "type": "string"
+                    },
+                    "author": {
+                        "type": "objectId"
+                    },
+                    "content": {
+                        "type": "string"
+                    },
+                    "created": {
+                        "type": "timestamp-millis"
+                    },
+                    "expires": {
+                        "type": "timestamp-millis"
+                    },
+                    "id": {
+                        "type": "string"
+                    },
+                    "important": {
+                        "type": "boolean"
+                    },
+                    "previousVersions": {
+                        "items": {
+                            "id": "urn:jsonschema:models:BaseNote",
+                            "properties": {
+                                "author": {
+                                    "type": "objectId"
+                                },
+                                "content": {
+                                    "type": "string"
+                                },
+                                "created": {
+                                    "type": "timestamp-millis"
+                                },
+                                "expires": {
+                                    "type": "timestamp-millis"
+                                },
+                                "important": {
+                                    "type": "boolean"
+                                },
+                                "previousVersions": {
+                                    "items": {
+                                        "$ref": "urn:jsonschema:models:BaseNote",
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                },
+                                "title": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "title": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "outbound": {
+            "type": "timestamp-millis"
+        },
+        "passengerSummary": {
+            "id": "urn:jsonschema:models:booking:PassengerSummary",
+            "properties": {
+                "adults": {
+                    "type": "integer"
+                },
+                "children": {
+                    "type": "integer"
+                },
+                "infants": {
+                    "type": "integer"
+                },
+                "total": {
+                    "type": "integer"
+                }
+            },
+            "type": "object"
+        },
+        "passengers": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Passenger",
+                "properties": {
+                    "citizenship": {
+                        "type": "string"
+                    },
+                    "countryOfResidence": {
+                        "type": "string"
+                    },
+                    "dateOfBirth": {
+                        "type": "timestamp-millis"
+                    },
+                    "firstName": {
+                        "type": "string"
+                    },
+                    "id": {
+                        "type": "string"
+                    },
+                    "lastName": {
+                        "type": "string"
+                    },
+                    "lead": {
+                        "type": "boolean"
+                    },
+                    "middleName": {
+                        "type": "string"
+                    },
+                    "passportExpiry": {
+                        "type": "timestamp-millis"
+                    },
+                    "passportIssue": {
+                        "type": "timestamp-millis"
+                    },
+                    "passportIssueLocation": {
+                        "type": "string"
+                    },
+                    "passportNumber": {
+                        "type": "string"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "enum": [
+                            "ADULT",
+                            "CHILD",
+                            "INFANT"
+                        ],
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "previousVisitor": {
+            "type": "objectId"
+        },
+        "price": {
+            "type": "number"
+        },
+        "productCode": {
+            "type": "string"
+        },
+        "productName": {
+            "type": "string"
+        },
+        "reference": {
+            "type": "string"
+        },
+        "retailBranch": {
+            "id": "urn:jsonschema:models:access:RetailBranch",
+            "properties": {
+                "addresses": {
+                    "items": {
+                        "$ref": "urn:jsonschema:tracking:models:TypedAddress",
+                        "type": "object"
+                    },
+                    "type": "array"
+                },
+                "association": {
+                    "$ref": "urn:jsonschema:models:Association",
+                    "type": "object"
+                },
+                "code": {
+                    "type": "string"
+                },
+                "emailAddress": {
+                    "items": {
+                        "$ref": "urn:jsonschema:tracking:models:EmailAddress",
+                        "type": "object"
+                    },
+                    "type": "array"
+                },
+                "id": {
+                    "type": "objectId"
+                },
+                "imported": {
+                    "type": "boolean"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "phone": {
+                    "items": {
+                        "$ref": "urn:jsonschema:tracking:models:TelephoneNumber",
+                        "type": "object"
+                    },
+                    "type": "array"
+                }
+            },
+            "type": "object"
+        },
+        "source": {
+            "type": "string"
+        },
+        "tours": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Tour",
+                "properties": {
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "duration": {
+                        "type": "integer"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "pricingType": {
+                        "type": "string"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierRefNo": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "tmCode": {
+                        "type": "integer"
+                    },
+                    "tourCode": {
+                        "type": "string"
+                    },
+                    "tourName": {
+                        "type": "string"
+                    },
+                    "tourTags": {
+                        "items": {
+                            "id": "urn:jsonschema:models:booking:TourTag",
+                            "properties": {
+                                "category": {
+                                    "type": "string"
+                                },
+                                "value": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "tourType": {
+                        "type": "string"
+                    },
+                    "toursIndId": {
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "transfers": {
+            "items": {
+                "id": "urn:jsonschema:models:booking:Transfer",
+                "properties": {
+                    "cost": {
+                        "type": "number"
+                    },
+                    "deposit": {
+                        "type": "number"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "fare": {
+                        "type": "number"
+                    },
+                    "id": {
+                        "type": "integer"
+                    },
+                    "margin": {
+                        "type": "number"
+                    },
+                    "passengers": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "type": "array"
+                    },
+                    "price": {
+                        "type": "number"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "supplierCode": {
+                        "type": "string"
+                    },
+                    "supplierReference": {
+                        "type": "string"
+                    },
+                    "tax": {
+                        "type": "number"
+                    },
+                    "vehicle": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "userEditable": {
+            "type": "boolean"
+        },
+        "visitor": see Client schema
+    },
+    "type": "object"
 }
-[/block]
+```

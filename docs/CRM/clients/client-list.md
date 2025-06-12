@@ -16,34 +16,34 @@ next:
 ---
 The Client screen displays an overview of all clients in the system. The fields displayed in this view are listed below - 
 
-- Name 
-- Address 
-- City 
-- Zip/Postcode 
-- Registration
-- Phone 
-- Email 
-- Client Reference 
+* Name 
+* Address 
+* City 
+* Zip/Postcode 
+* Registration
+* Phone 
+* Email 
+* Client Reference 
 
 ## Filters
 
 You can apply various filters to the Clients screen to filter down the records being viewed, these include -  
 
-- All Clients
-- All Agents 
-- All Directs 
-- My Clients 
-- My Agents 
-- My Directs 
+* All Clients
+* All Agents 
+* All Directs 
+* My Clients 
+* My Agents 
+* My Directs 
 
 ## Search
 
 Search functionality on the Client's screen allows you to search Client's screen using various criteria including - 
 
-- Name 
-- ID
-- Phone 
-- Email 
+* Name 
+* ID
+* Phone 
+* Email 
 
 This search supports exact match and wildcard searches.  
 
@@ -51,10 +51,10 @@ This search supports exact match and wildcard searches.
 
 Advanced search allows you to search for a client using two search criteria. The following criteria can be included in an advanced search. 
 
-- Name 
-- ID 
-- Phone 
-- Email 
+* Name 
+* ID 
+* Phone 
+* Email 
 
 Advance search also supports exact match and wildcard searches. 
 

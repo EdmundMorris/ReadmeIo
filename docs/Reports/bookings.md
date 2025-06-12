@@ -11,21 +11,20 @@ next:
   description: ''
 ---
 Similarly to Quotes the Bookings report displays an overview of all Booking in CRM pulled from the reservation system. Within the Bookings report you can sort, search and filter Bookings, you can view bookings in more details in CRM without having to go into the reservation system. 
-[block:api-header]
-{
-  "title": "Booking List"
-}
-[/block]
+
+## Booking List
+
 The Bookings Report screen displays and overview of all Bookings in CRM displaying the following information -
 
-  * Booking Reference 
-  * Lead Passenger
-  * Departure Date 
-  * Booked Date 
-  * PAX
-  * Status 
+* Booking Reference 
+* Lead Passenger
+* Departure Date 
+* Booked Date 
+* PAX
+* Status 
 
-### Search 
+### Search
+
 Search functionality allows you to search clients screen using various criteria including - 
 
 * Booking Reference 
@@ -35,9 +34,10 @@ Search functionality allows you to search clients screen using various criteria 
 * Client Reference 
 * Client Phone 
 
-This search supports exact match and wildcard searches. Wildcard searches can be performed by putting an ‘*’ at the start or the end of the text entered. When searching in Reports you can also add a min and max date range to limit the results brought back. 
+This search supports exact match and wildcard searches. Wildcard searches can be performed by putting an ‘\*’ at the start or the end of the text entered. When searching in Reports you can also add a min and max date range to limit the results brought back. 
 
 ### Filter
+
 Bookings can be filtered using both booking date and departure date outlined below -
 
 * Booking date descending
@@ -45,19 +45,18 @@ Bookings can be filtered using both booking date and departure date outlined bel
 * Departure date descending
 * Departure date ascending 
 
-
 ### Pages
+
 You can move from one page to the next in Client screen using the arrows in top right corner, you can also enter the specific page you want to view within the client screen.
-[block:api-header]
-{
-  "title": "Booking View"
-}
-[/block]
+
+## Booking View
+
 Full details off each booking can be viewed in the Bookings Report. The information displayed on each individual booking will vary depending on what the client booked.
 
 Each individual booking will have a heading reflecting the following layout - Booking (Booking Reference Number) - Brand. 
 
 The Booking view contains all the core details the client booked for reference including -
+
 * Price  
 * Lead Passenger 
 * Departure Date - including the duration eg, 7 days 

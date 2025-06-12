@@ -10,21 +10,66 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Booking Schema](booking-schema-1)",
-  "title": "Nested Schema"
-}
-[/block]
+> 📘 Nested Schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Booking Schema](booking-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n    \"id\": \"urn:jsonschema:models:BookingReceipt\",\n    \"properties\": {\n        \"association\": {\n            \"id\": \"urn:jsonschema:models:Association\",\n            \"properties\": {\n                \"organisation\": {\n                    \"type\": \"string\"\n                },\n                \"organisationId\": {\n                    \"type\": \"objectId\"\n                },\n                \"owner\": {\n                    \"type\": \"string\"\n                },\n                \"ownerId\": {\n                    \"type\": \"objectId\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"author\": {\n            \"type\": \"objectId\"\n        },\n        \"authorisationCode\": {\n            \"type\": \"string\"\n        },\n        \"booking\": see Booking schema,\n        \"comment\": {\n            \"type\": \"string\"\n        },\n        \"date\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"id\": {\n            \"type\": \"objectId\"\n        },\n        \"passengerIds\": {\n            \"items\": {\n                \"type\": \"string\"\n            },\n            \"type\": \"array\"\n        },\n        \"reference\": {\n            \"type\": \"string\"\n        },\n        \"type\": {\n            \"type\": \"string\"\n        },\n        \"value\": {\n            \"type\": \"number\"\n        }\n    },\n    \"type\": \"object\"\n}",
-      "language": "json"
-    }
-  ]
+    "id": "urn:jsonschema:models:BookingReceipt",
+    "properties": {
+        "association": {
+            "id": "urn:jsonschema:models:Association",
+            "properties": {
+                "organisation": {
+                    "type": "string"
+                },
+                "organisationId": {
+                    "type": "objectId"
+                },
+                "owner": {
+                    "type": "string"
+                },
+                "ownerId": {
+                    "type": "objectId"
+                }
+            },
+            "type": "object"
+        },
+        "author": {
+            "type": "objectId"
+        },
+        "authorisationCode": {
+            "type": "string"
+        },
+        "booking": see Booking schema,
+        "comment": {
+            "type": "string"
+        },
+        "date": {
+            "type": "timestamp-millis"
+        },
+        "id": {
+            "type": "objectId"
+        },
+        "passengerIds": {
+            "items": {
+                "type": "string"
+            },
+            "type": "array"
+        },
+        "reference": {
+            "type": "string"
+        },
+        "type": {
+            "type": "string"
+        },
+        "value": {
+            "type": "number"
+        }
+    },
+    "type": "object"
 }
-[/block]
+```

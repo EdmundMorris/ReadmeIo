@@ -10,11 +10,8 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Custom Reports"
-}
-[/block]
+## Custom Reports
+
 ### Report Type Configuration
 
 Control which reports appear in Report Types

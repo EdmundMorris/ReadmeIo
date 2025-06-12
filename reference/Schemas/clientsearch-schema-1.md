@@ -10,21 +10,39 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"results\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : Client (see Client Schema page)\n      }\n    },\n    \"_meta\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"results\" : {\n          \"type\" : \"number\"\n        },\n        \"totalPages\" : {\n          \"type\" : \"number\"\n        },\n        \"currentPage\" : {\n          \"type\" : \"number\"\n        },\n        \"pageSize\" : {\n          \"type\" : \"number\"\n        }\n      }\n    }\n  }\n}",
-      "language": "json"
+  "type" : "object",
+  "properties" : {
+    "results" : {
+      "type" : "array",
+      "items" : {
+        "type" : Client (see Client Schema page)
+      }
+    },
+    "_meta" : {
+      "type" : "object",
+      "properties" : {
+        "results" : {
+          "type" : "number"
+        },
+        "totalPages" : {
+          "type" : "number"
+        },
+        "currentPage" : {
+          "type" : "number"
+        },
+        "pageSize" : {
+          "type" : "number"
+        }
+      }
     }
-  ]
+  }
 }
-[/block]
+```

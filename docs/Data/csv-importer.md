@@ -10,820 +10,2996 @@ metadata:
 next:
   description: ''
 ---
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/b433424-Data_-_CSV_Importer.jpg",
-        "Data - CSV Importer.jpg",
-        3840,
-        2160,
-        "#dbbdc3"
-      ],
-      "caption": ""
-    }
-  ]
-}
-[/block]
+![3840](https://files.readme.io/b433424-Data_-_CSV_Importer.jpg "Data - CSV Importer.jpg")
 
-[block:callout]
-{
-  "type": "warning",
-  "body": "This operation is a bulk insert, if multiple changes exist for one record in the CSV this may cause unexpected behaviour.",
-  "title": ""
-}
-[/block]
+> 🚧
+>
+> This operation is a bulk insert, if multiple changes exist for one record in the CSV this may cause unexpected behaviour.
 
-[block:callout]
-{
-  "type": "warning",
-  "body": "If a format is expected (e.g. date) and the data is not in this format, the import will continue but ignore that field."
-}
-[/block]
+> 🚧 If a format is expected (e.g. date) and the data is not in this format, the import will continue but ignore that field.
 
-[block:callout]
-{
-  "type": "success",
-  "body": "Import files should be in UTF-8, this will ensure the importer manages special characters correctly."
-}
-[/block]
+> 👍 Import files should be in UTF-8, this will ensure the importer manages special characters correctly.
 
-[block:api-header]
-{
-  "title": "Users"
-}
-[/block]
+## Users
+
 ## Users.csv
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "2-0": "fullName",
-    "3-0": "Primary",
-    "4-0": "roles",
-    "5-0": "settings",
-    "6-0": "password",
-    "0-1": "Text",
-    "0-2": "A way of describing a user uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1_1, sourcename2_1",
-    "2-1": "Text",
-    "3-1": "Boolean",
-    "3-2": "True / False",
-    "6-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "4-2": "role1 role2 role3",
-    "5-2": "Used to set any further settings on the user (not roles):\nsomeValue:hi someOtherValue:ho",
-    "1-0": "UserEmail",
-    "1-1": "Text"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A way of describing a user uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1\_1, sourcename2\_1
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        UserEmail
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        fullName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Primary
+      </td>
+
+      <td>
+        Boolean
+      </td>
+
+      <td>
+        True / False
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        roles
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        role1 role2 role3
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        settings
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Used to set any further settings on the user (not roles):\
+        someValue:hi someOtherValue:ho
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        password
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## Targets.csv
 
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "User Email",
-    "0-1": "String",
-    "0-2": "Email the user use to login to Holisitc",
-    "1-0": "Month",
-    "1-1": "Number",
-    "1-2": "Numerical representation of the calendar months eg: 01/ 1 for January",
-    "2-0": "Year",
-    "2-1": "Number",
-    "2-2": "Calendar year \neg: 2019",
-    "3-0": "Revenue",
-    "3-1": "Decimal",
-    "3-2": "Expected  Revenue for the user per month\neg: 20.5",
-    "4-0": "Revenue Stretch",
-    "4-1": "Decimal",
-    "4-2": "Revenue stretch for the user per month\neg: 30.5",
-    "5-0": "Profit",
-    "5-1": "Decimal",
-    "5-2": "Expected Profit for the user per month\neg: 40.10",
-    "6-0": "Profit Stretch",
-    "6-1": "Decimal",
-    "6-2": "Expected Profit Stretch for the user per month\neg: 50.10"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
 
-[block:api-header]
-{
-  "title": "Clients"
-}
-[/block]
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        User Email
+      </td>
+
+      <td>
+        String
+      </td>
+
+      <td>
+        Email the user use to login to Holisitc
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Month
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Numerical representation of the calendar months eg: 01/ 1 for January
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Year
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Calendar year\
+        eg: 2019
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Revenue
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected  Revenue for the user per month\
+        eg: 20.5
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Revenue Stretch
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Revenue stretch for the user per month\
+        eg: 30.5
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Profit
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected Profit for the user per month\
+        eg: 40.10
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Profit Stretch
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Expected Profit Stretch for the user per month\
+        eg: 50.10
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## Clients
+
 ## Clients.csv
-[block:callout]
-{
-  "type": "warning",
-  "body": "You will not be able to import Agents and Directs in the same file, you will need to select the client type once the CSV is imported"
-}
-[/block]
 
-[block:parameters]
-{
-  "data": {
-    "0-0": "Unique",
-    "0-1": "Text",
-    "0-2": "A way of describing a client uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1_1, sourcename2_1",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "4-0": "Salutation",
-    "5-0": "Title",
-    "6-0": "FirstName",
-    "7-0": "MiddleName",
-    "8-0": "LastName",
-    "5-2": "Title\tText\tThe title: Mr, Mrs, Ms, Miss etc.",
-    "6-2": "If this field is populated, Name should be left blank",
-    "7-2": "If this field is populated, Name should be left blank",
-    "8-2": "If this field is populated, Name should be left blank",
-    "9-0": "Name",
-    "9-1": "Text",
-    "9-2": "If this field is populated, FirstName, MiddleName & LastName should be left blank",
-    "10-0": "DateOfBirth",
-    "10-1": "Date",
-    "10-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "11-0": "Email",
-    "11-1": "Text",
-    "11-2": "If there are multiple emails, use ClientEmails.csv referring to the Unique id of this client\nThe email address of the client",
-    "12-0": "Gender",
-    "12-1": "Text",
-    "12-2": "Male/Female/Other",
-    "13-0": "Deceased",
-    "13-1": "Number",
-    "13-2": "1 if the client is deceased, 0 or blank otherwise",
-    "14-0": "Address1",
-    "15-0": "Address2",
-    "16-0": "Address3",
-    "14-1": "Text",
-    "15-1": "Text",
-    "16-1": "Text",
-    "17-1": "Text",
-    "18-1": "Text",
-    "19-1": "Text",
-    "20-1": "Text",
-    "21-1": "Text",
-    "22-1": "Date",
-    "17-0": "City",
-    "18-0": "CountyProvince",
-    "14-2": "If there are multiple addresses, use ClientAddresses.csv referring to the Unique id of this client.\nThe first line of the client's address.",
-    "19-0": "ZipOrPostcode",
-    "20-0": "Country",
-    "21-0": "PhoneNumber",
-    "21-2": "If there are multiple phone numbers, use ClientPhoneNumbers.csv referring to the Unique id of this client.\nThe clients phone number, in one of the following formats:\nUK Long Distance, e.g. 02912345678\nE.164 Format, e.g. +442912345678",
-    "23-0": "LastDateActive",
-    "22-0": "DateRegistered",
-    "23-1": "Date",
-    "24-1": "Date",
-    "25-1": "Date",
-    "22-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "23-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "24-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "25-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "24-0": "LastDateModified",
-    "25-0": "LastMarketingDate",
-    "26-0": "NOKFirstName",
-    "27-0": "NOKMiddleName",
-    "28-0": "NOKLastName",
-    "26-1": "Text",
-    "27-1": "Text",
-    "28-1": "Text",
-    "29-1": "Text",
-    "30-1": "Text",
-    "31-1": "Text",
-    "33-1": "JSON",
-    "29-0": "NOKRelationship",
-    "30-0": "NOKPhoneNumber",
-    "31-0": "**(deprecated)**\nGroups",
-    "33-0": "CustomFields",
-    "26-2": "The first name of the next of kin",
-    "27-2": "The middle name of the next of kin",
-    "28-2": "The last name of the next of kin",
-    "29-2": "The relationship of the next of kin",
-    "30-2": "The next of kin's phone number, in one of the following formats:\nUK Long Distance, e.g. 02912345678\nE.164 Format, e.g. +442912345678",
-    "31-2": "**(deprecated)**\nGroups, e.g. \"Direct\" or \"Agency\".  Use spaces to separate multiple groups.",
-    "33-2": "Any extra information to store on the client.  Must not be a nested object\n{\n\"someValue\": 1,\n\"someOtherValue: \"test\"\n}",
-    "2-0": "tlClientRef",
-    "1-0": "id",
-    "3-0": "reference",
-    "3-2": "Friendly Ref",
-    "2-2": "Inspiretec Reservations Client Ref",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "1-2": "Client Id",
-    "32-0": "Account Holder Email Address",
-    "32-1": "Text",
-    "32-2": "Email address of the user you wish to be the account holder"
-  },
-  "cols": 3,
-  "rows": 34
-}
-[/block]
+> 🚧 You will not be able to import Agents and Directs in the same file, you will need to select the client type once the CSV is imported
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A way of describing a client uniquely in your data.  This will be used during the data import stage only, and can be in any format, i.e. if you are importing from multiple sources:  sourcename1\_1, sourcename2\_1
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        id
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Client Id
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        tlClientRef
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Inspiretec Reservations Client Ref
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Friendly Ref
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Salutation
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Title
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Title	Text	The title: Mr, Mrs, Ms, Miss etc.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        FirstName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If this field is populated, Name should be left blank
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        MiddleName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If this field is populated, Name should be left blank
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If this field is populated, Name should be left blank
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If this field is populated, FirstName, MiddleName & LastName should be left blank
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DateOfBirth
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Email
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If there are multiple emails, use ClientEmails.csv referring to the Unique id of this client\
+        The email address of the client
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Gender
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Male/Female/Other
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Deceased
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        1 if the client is deceased, 0 or blank otherwise
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If there are multiple addresses, use ClientAddresses.csv referring to the Unique id of this client.\
+        The first line of the client's address.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CountyProvince
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZipOrPostcode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PhoneNumber
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        If there are multiple phone numbers, use ClientPhoneNumbers.csv referring to the Unique id of this client.\
+        The clients phone number, in one of the following formats:\
+        UK Long Distance, e.g. 02912345678\
+        E.164 Format, e.g. +442912345678
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DateRegistered
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastDateActive
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastDateModified
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastMarketingDate
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        NOKFirstName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The first name of the next of kin
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        NOKMiddleName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The middle name of the next of kin
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        NOKLastName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The last name of the next of kin
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        NOKRelationship
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The relationship of the next of kin
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        NOKPhoneNumber
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The next of kin's phone number, in one of the following formats:\
+        UK Long Distance, e.g. 02912345678\
+        E.164 Format, e.g. +442912345678
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        **(deprecated)**\
+        Groups
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        **(deprecated)**\
+        Groups, e.g. "Direct" or "Agency".  Use spaces to separate multiple groups.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Account Holder Email Address
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Email address of the user you wish to be the account holder
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CustomFields
+      </td>
+
+      <td>
+        JSON
+      </td>
+
+      <td>
+        Any extra information to store on the client.  Must not be a nested object\
+        \{\
+        "someValue": 1,\
+        "someOtherValue: "test"\
+        }
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## ClientAddresses.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "0-2": "The unique client id from (Clients.csv)",
-    "1-0": "Address1",
-    "2-0": "Address2",
-    "3-0": "Address3",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "4-0": "City",
-    "5-0": "CountyProvince",
-    "6-0": "ZipOrPostcode",
-    "7-0": "Country"
-  },
-  "cols": 3,
-  "rows": 8
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The unique client id from (Clients.csv)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CountyProvince
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZipOrPostcode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## ClientEmails.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "0-0": "Unique",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-2": "The unique client id from (Clients.csv)",
-    "0-1": "Text",
-    "1-0": "Email",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Number",
-    "4-1": "Number",
-    "5-1": "Text",
-    "1-2": "The email address",
-    "2-0": "Type",
-    "3-0": "Active",
-    "4-0": "Primary",
-    "5-0": "Comment",
-    "2-2": "\"Home\" | \"Work\" | \"Other\".  Will default to \"Other\" if blank.",
-    "3-2": "0 if not active, 1 or omitted if active",
-    "4-2": "1 if the primary email for the client.  0 or omitted otherwise",
-    "5-2": "Optional comment about email"
-  },
-  "cols": 3,
-  "rows": 6
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The unique client id from (Clients.csv)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Email
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The email address
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        "Home" | "Work" | "Other".  Will default to "Other" if blank.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Active
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        0 if not active, 1 or omitted if active
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Primary
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        1 if the primary email for the client.  0 or omitted otherwise
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comment
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Optional comment about email
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## ClientPhoneNumbers.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "0-2": "The unique client id from (Clients.csv)",
-    "1-0": "PhoneNumber",
-    "2-0": "Type",
-    "3-0": "Active",
-    "4-0": "Primary",
-    "5-0": "Comment",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Number",
-    "4-1": "Number",
-    "5-1": "Text",
-    "1-2": "The phone number, in one of the following formats:\nUK Long Distance, e.g. 02912345678\nE.164 Format, e.g. +442912345678",
-    "2-2": "\"Home\" | \"Mobile\" | \"Office\" | \"Other\".  Will default to \"Other\" if blank.",
-    "3-2": "0 if not active, 1 or omitted if active",
-    "4-2": "1 if the primary email for the client.  0 or omitted otherwise",
-    "5-2": "Optional comment about email"
-  },
-  "cols": 3,
-  "rows": 6
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The unique client id from (Clients.csv)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PhoneNumber
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The phone number, in one of the following formats:\
+        UK Long Distance, e.g. 02912345678\
+        E.164 Format, e.g. +442912345678
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        "Home" | "Mobile" | "Office" | "Other".  Will default to "Other" if blank.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Active
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        0 if not active, 1 or omitted if active
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Primary
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        1 if the primary email for the client.  0 or omitted otherwise
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comment
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Optional comment about email
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## ClientCustomValues.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "0-0": "Unique",
-    "1-0": "Name",
-    "2-0": "Value",
-    "3-0": "Format",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-2": ""
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
 
-[block:callout]
-{
-  "type": "info",
-  "title": "Key Custom Values",
-  "body": "Custom values are used for various purposes throughout the client record, but the key ones which are more likely to be used in the importer are\n  * preferredBrandId\n  * associatedBrands (requires brand IDs not name)\n  * lastConfirmedBooker\n  * bookingAnniversary\n  * originalSource\n  * originalSubSource\n  * latestSubSource\n  * latestSource\n\nNote: when importing associatedBrands the brand Ids are separated with space, eg.\n\nClient Id,Name,Value,Format\n12, associatedBrands, Id1 Id2 Id3, ALPHA_NUMERIC_ARRAY"
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Value
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Format
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+> 📘 Key Custom Values
+>
+> Custom values are used for various purposes throughout the client record, but the key ones which are more likely to be used in the importer are
+>
+> * preferredBrandId
+> * associatedBrands (requires brand IDs not name)
+> * lastConfirmedBooker
+> * bookingAnniversary
+> * originalSource
+> * originalSubSource
+> * latestSubSource
+> * latestSource
+>
+> Note: when importing associatedBrands the brand Ids are separated with space, eg.
+>
+> Client Id,Name,Value,Format\
+> 12, associatedBrands, Id1 Id2 Id3, ALPHA\_NUMERIC\_ARRAY
+
 ## ClientMembership.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "0-2": "Client Unique",
-    "1-0": "Type",
-    "1-1": "Text",
-    "2-0": "Identifier",
-    "3-0": "expiryDate",
-    "3-1": "Date",
-    "3-2": "Date, in ISO 8601 format, e.g. 1970-12-30"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
 
-[block:callout]
-{
-  "type": "info",
-  "body": "clientId, type & identifier are mandatory fields\nA client must exist for this importer to save any information onto Holistic"
-}
-[/block]
+| Header     | Type | Description                               |
+| :--------- | :--- | :---------------------------------------- |
+| Unique     | Text | Client Unique                             |
+| Type       | Text |                                           |
+| Identifier |      |                                           |
+| expiryDate | Date | Date, in ISO 8601 format, e.g. 1970-12-30 |
+
+> 📘 clientId, type & identifier are mandatory fields\
+> A client must exist for this importer to save any information onto Holistic
+
 ## Client Delete
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Email",
-    "0-1": "Text",
-    "1-0": "TLClientRef",
-    "2-0": "Client ID",
-    "3-0": "ABTA",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
 
-[block:callout]
-{
-  "type": "success",
-  "body": "User must provide two IDs and one must be email"
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
 
-[block:callout]
-{
-  "type": "danger",
-  "body": "Deletes are irreversible!"
-}
-[/block]
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Email
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        TLClientRef
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Client ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ABTA
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+> 👍 User must provide two IDs and one must be email
+
+> ❗️ Deletes are irreversible!
+
 ## Notes.csv
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Client Id",
-    "0-1": "text",
-    "0-2": "Long Id of the client",
-    "1-0": "Notes",
-    "1-1": "Text",
-    "1-2": "Notes adding to the Visitor",
-    "2-0": "Important",
-    "2-1": "boolean",
-    "2-2": "A Boolean flag to say if the note is important or not",
-    "3-0": "Expiry Date",
-    "3-1": "DateTime",
-    "3-2": "The expiry dateTime, in ISO 8601 format\n(With optional UTC offset)\n2017-09-29T10:32:26+00:00\n2017-09-29T10:32:26Z"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Client Id
+      </td>
+
+      <td>
+        text
+      </td>
+
+      <td>
+        Long Id of the client
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Notes
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Notes adding to the Visitor
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Important
+      </td>
+
+      <td>
+        boolean
+      </td>
+
+      <td>
+        A Boolean flag to say if the note is important or not
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Expiry Date
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        The expiry dateTime, in ISO 8601 format\
+        (With optional UTC offset)\
+        2017-09-29T10:32:26+00:00\
+        2017-09-29T10:32:26Z
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## MarketingPreference.csv
-[block:parameters]
-{
-  "data": {
-    "0-0": "Client Id",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-1": "Text",
-    "0-2": "Long Id of the client",
-    "1-0": "Brand",
-    "1-1": "Text",
-    "1-2": "(Make sure the name is typed exactly as it is displayed in Holistic)\nFor Default Marketing Preferences provide \"DEFAULT\",\nfor brand Marketing preference provide full Brand Name",
-    "2-0": "preference",
-    "3-0": "OptInOut",
-    "2-1": "Text",
-    "2-2": "The type of marketing preferences eg: email, post\n(Make sure the name is given exactly as it's in Holistic)",
-    "3-1": "Text",
-    "3-2": "An option to OptIn or OptOut of the preference\nProvide \"IN\" for opting In\nor \"OUT\" for opting out"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Client Id
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Long Id of the client
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Brand
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        (Make sure the name is typed exactly as it is displayed in Holistic)\
+        For Default Marketing Preferences provide "DEFAULT",\
+        for brand Marketing preference provide full Brand Name
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        preference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The type of marketing preferences eg: email, post\
+        (Make sure the name is given exactly as it's in Holistic)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        OptInOut
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        An option to OptIn or OptOut of the preference\
+        Provide "IN" for opting In\
+        or "OUT" for opting out
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## APIS.csv
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Client Id",
-    "0-1": "Text",
-    "0-2": "Long Id of the client",
-    "1-0": "First Name",
-    "1-1": "Text",
-    "1-2": "Passenger First Name",
-    "2-0": "Middle Name",
-    "2-1": "Text",
-    "2-2": "Passenger Middle Name",
-    "3-0": "Last Name",
-    "3-1": "Text",
-    "3-2": "Passenger Last Name",
-    "4-0": "Date Of Birth",
-    "4-1": "Date",
-    "4-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "5-0": "Citizenship",
-    "5-1": "Text",
-    "5-2": "",
-    "6-0": "Country of Residence",
-    "6-1": "Text",
-    "7-0": "Passport Number",
-    "7-1": "Text",
-    "8-0": "Passport Issue Location",
-    "8-1": "Text",
-    "9-0": "Destination Address",
-    "9-1": "Text",
-    "10-0": "Passport Issue Date",
-    "11-0": "Passport Expiry Date",
-    "10-1": "Date",
-    "11-1": "Date",
-    "10-2": "Date, in ISO 8601 format, e.g. 1970-12-30",
-    "11-2": "Date, in ISO 8601 format, e.g. 1970-12-30"
-  },
-  "cols": 3,
-  "rows": 12
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Client Id
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Long Id of the client
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        First Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Passenger First Name
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Middle Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Passenger Middle Name
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Last Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Passenger Last Name
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Date Of Birth
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Citizenship
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country of Residence
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Passport Number
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Passport Issue Location
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Destination Address
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Passport Issue Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Passport Expiry Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+        Date, in ISO 8601 format, e.g. 1970-12-30
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## Preference.csv
+
 Please make sure values providing for group, Key and value in the CSV file matches the exact name in Holistic
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "0-0": "Client Id",
-    "h-2": "Description",
-    "0-1": "Text",
-    "0-2": "Long Id of the client",
-    "1-0": "Group",
-    "1-1": "Text",
-    "2-0": "Key",
-    "2-1": "Text",
-    "3-0": "Value",
-    "1-2": "Group Name given in User Defined Tags in Tag Manager",
-    "2-2": "Key given in User Defined Tag  in Tag Manager",
-    "3-2": "Values given in User Defined Tags  in Tag Manager"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
 
-[block:api-header]
-{
-  "title": "Quotes"
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Client Id
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Long Id of the client
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Group
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Group Name given in User Defined Tags in Tag Manager
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Key
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Key given in User Defined Tag  in Tag Manager
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Value
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+        Values given in User Defined Tags  in Tag Manager
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## Quotes
+
 ## Quotes.csv
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "1-0": "Reference",
-    "1-2": "The reference of the quote (Used by Holistic)",
-    "0-2": "A unique way of identifying the quote (Will not be used by Holistic)",
-    "2-0": "ABTA",
-    "3-0": "Address1",
-    "4-0": "Address2",
-    "5-0": "Address3",
-    "6-0": "City",
-    "7-0": "CountyProvince",
-    "8-0": "ZipOrPostcode",
-    "8-1": "Text",
-    "9-0": "Country",
-    "9-1": "Text",
-    "10-1": "Number | Text",
-    "10-2": "The user's LongID or friendly ID",
-    "10-0": "CreatedBy",
-    "11-0": "Created",
-    "11-1": "DateTime",
-    "11-2": "The created dateTime, in ISO 8601 format\n(With optional UTC offset)\n2017-09-29T10:32:26+00:00\n2017-09-29T10:32:26Z",
-    "12-0": "VisitorUnique",
-    "12-1": "Text",
-    "12-2": "The visitor's unique id used in Clients.csv",
-    "13-1": "Text",
-    "13-0": "Currency",
-    "14-0": "Price",
-    "15-0": "Duration",
-    "16-0": "ProductCode",
-    "17-0": "ProductName",
-    "18-0": "PassTotal",
-    "19-0": "PassAdults",
-    "20-0": "PassChildren",
-    "21-0": "PassInfants",
-    "21-1": "Number",
-    "20-1": "Number",
-    "19-1": "Number",
-    "18-1": "Number",
-    "15-1": "Number",
-    "14-1": "Number",
-    "16-1": "Text",
-    "17-1": "Text",
-    "18-2": "Passenger",
-    "19-2": "Passenger",
-    "20-2": "Passenger",
-    "21-2": "Passenger",
-    "22-0": "depDate",
-    "22-1": "Text",
-    "22-2": "Departure date"
-  },
-  "cols": 3,
-  "rows": 23
-}
-[/block]
-## QuoteAccommodation.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "10-1": "Text",
-    "11-1": "Text",
-    "12-1": "Text",
-    "13-1": "Text",
-    "14-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this accommodation is for",
-    "14-2": "A list of strings, separated by spaces?",
-    "1-0": "Name",
-    "2-0": "Resort",
-    "3-0": "Type",
-    "4-0": "Room",
-    "5-0": "Address1",
-    "6-0": "Address2",
-    "7-0": "Address3",
-    "8-0": "City",
-    "9-0": "CountyProvince",
-    "10-0": "ZipOrPostCode",
-    "11-0": "Country",
-    "12-0": "SupplierCode",
-    "13-0": "SupplierName",
-    "14-0": "Supplements"
-  },
-  "cols": 3,
-  "rows": 15
-}
-[/block]
-## QuoteFlights.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this flight is for",
-    "1-2": "INBOUND | OUTBOUND",
-    "0-0": "QuoteUnique",
-    "1-0": "Direction",
-    "2-0": "Reference",
-    "3-0": "Airline",
-    "4-0": "DepartureAirportCode",
-    "5-0": "DepartureAirportName",
-    "6-0": "ArrivalAirportCode",
-    "7-0": "ArrivalAirportName"
-  },
-  "cols": 3,
-  "rows": 8
-}
-[/block]
-## QuoteTransfers.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this transfer is for",
-    "1-0": "Name",
-    "2-0": "SupplierCode",
-    "3-0": "SupplierName"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
-## QuoteExtras.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "0-0": "QuoteUnique",
-    "1-0": "Vehicle",
-    "2-0": "SupplierCode",
-    "3-0": "SupplierName",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this extra is for",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description"
-  },
-  "cols": 3,
-  "rows": 4
-}
-[/block]
-## QuoteNotes.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "1-0": "Content",
-    "1-1": "Text",
-    "2-1": "DateTime",
-    "2-0": "Created",
-    "3-0": "Title",
-    "4-0": "Author"
-  },
-  "cols": 3,
-  "rows": 5
-}
-[/block]
-## QuotePassengers.csv (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "1-0": "Title",
-    "1-1": "Text",
-    "2-0": "FirstName",
-    "2-1": "Text",
-    "3-0": "LastName",
-    "3-1": "Text",
-    "4-0": "DateOfBirth",
-    "5-0": "Type",
-    "6-0": "Lead",
-    "6-1": "Boolean",
-    "5-1": "Text",
-    "4-2": "The created dateTime, in ISO 8601 format\n(With optional UTC offset)\n2017-09-29T10:32:26+00:00\n2017-09-29T10:32:26Z",
-    "4-1": "DateTime",
-    "5-2": "ADULT | CHILD | INFANT",
-    "6-2": "Y/N | true/false | 1/0"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
 
-[block:api-header]
-{
-  "title": "Bookings"
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A unique way of identifying the quote (Will not be used by Holistic)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The reference of the quote (Used by Holistic)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ABTA
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CountyProvince
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZipOrPostcode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CreatedBy
+      </td>
+
+      <td>
+        Number | Text
+      </td>
+
+      <td>
+        The user's LongID or friendly ID
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Created
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        The created dateTime, in ISO 8601 format\
+        (With optional UTC offset)\
+        2017-09-29T10:32:26+00:00\
+        2017-09-29T10:32:26Z
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        VisitorUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The visitor's unique id used in Clients.csv
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Currency
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Duration
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ProductCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ProductName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PassTotal
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PassAdults
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PassChildren
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PassInfants
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        depDate
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Departure date
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuoteAccommodation.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this accommodation is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Resort
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Room
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CountyProvince
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZipOrPostCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplements
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A list of strings, separated by spaces?
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuoteFlights.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this flight is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Direction
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        INBOUND | OUTBOUND
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Airline
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DepartureAirportCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DepartureAirportName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ArrivalAirportCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ArrivalAirportName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuoteTransfers.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this transfer is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuoteExtras.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this extra is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Vehicle
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuoteNotes.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Content
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Created
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Title
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Author
+      </td>
+
+      <td>
+
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## QuotePassengers.csv (Optional)
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Title
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        FirstName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DateOfBirth
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        The created dateTime, in ISO 8601 format\
+        (With optional UTC offset)\
+        2017-09-29T10:32:26+00:00\
+        2017-09-29T10:32:26Z
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        ADULT | CHILD | INFANT
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Lead
+      </td>
+
+      <td>
+        Boolean
+      </td>
+
+      <td>
+        Y/N | true/false | 1/0
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+## Bookings
+
 ## Bookings.csv
 
 Bookings extends Quotes, so all fields of quote, and list CSVs are available – replacing QuoteUnique with BookingUnique etc.
 
 In addition, the following fields are available:
 
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Number",
-    "2-1": "Number",
-    "3-1": "Number",
-    "4-1": "Number",
-    "5-1": "Number",
-    "0-2": "A unique way of identifying the booking (Will not be used by Holistic)",
-    "1-2": "The quote that this booking is for",
-    "6-2": "CANCELLED | CONFIRMED | OPTIONED | UNKNOWN",
-    "1-0": "QuoteUnique",
-    "2-0": "Cost",
-    "3-0": "Paid",
-    "4-0": "Due",
-    "5-0": "Margin",
-    "6-0": "Status",
-    "7-0": "Source",
-    "8-0": "Rebooked"
-  },
-  "cols": 3,
-  "rows": 9
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A unique way of identifying the booking (Will not be used by Holistic)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The quote that this booking is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Paid
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Due
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Status
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        CANCELLED | CONFIRMED | OPTIONED | UNKNOWN
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Source
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Rebooked
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 On top of the base booking record, the following can be imported with a "Booking Unique" and the same fields as quotes
 
-  * BookingAccommodation.csv (Optional)
-  * BookingFlights.csv (Optional)
-  * BookingTransfers.csv (Optional)  
-  * BookingExtras.csv (Optional)
-  * BookingNotes.csv (Optional)
-  * BookingPassengers.csv (Optional)
+* BookingAccommodation.csv (Optional)
+* BookingFlights.csv (Optional)
+* BookingTransfers.csv (Optional)  
+* BookingExtras.csv (Optional)
+* BookingNotes.csv (Optional)
+* BookingPassengers.csv (Optional)

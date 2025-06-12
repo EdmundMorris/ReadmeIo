@@ -10,9 +10,4 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "TBD"
-}
-[/block]
+> 📘 TBD

@@ -10,9 +10,4 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "There are currently no extra settings for this module"
-}
-[/block]
+> 📘 There are currently no extra settings for this module

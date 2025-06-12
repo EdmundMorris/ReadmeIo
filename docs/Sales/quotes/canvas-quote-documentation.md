@@ -14,7 +14,7 @@ next:
 ---
 Canvas enables you to send out rich content quote documentation to customers.
 
-## To create a quote document simply navigate to the quote you wish to send and select 'Create Customer Quote' 
+## To create a quote document simply navigate to the quote you wish to send and select 'Create Customer Quote'
 
 This will then open the quote template for you. You can move items around and add more text boxes or images using the tools on the left hand menu. Once you are happy, select 'Publish Quote Document'. 
 

@@ -60,7 +60,7 @@ On top of the base booking record, the following can be imported with a "Booking
 
 - BookingAccommodation (Optional)
 - BookingFlights (Optional)
-- BookingTransfers (Optional)  
+- BookingTransfers (Optional)
 - BookingExtras (Optional)
 - BookingTours (Optional)
 - BookingCarHire (Optional)

@@ -15,10 +15,6 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please note that pressing **Try It!** will send a request with the data you input in the params section not the example.",
-  "title": "Try It!"
-}
-[/block]
+> 📘 Try It!
+>
+> Please note that pressing **Try It!** will send a request with the data you input in the params section not the example.

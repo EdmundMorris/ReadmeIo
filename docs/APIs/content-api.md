@@ -10,23 +10,20 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Recommended Content API"
-}
-[/block]
-Route: ```/api/v1.10/content/recommend/:userIdentifier``` (to use a known user ID)
-Route: ```/api/v1.10/content/recommend``` (to use personalise cookie)
+## Recommended Content API
+
+Route: `/api/v1.10/content/recommend/:userIdentifier` (to use a known user ID)\
+Route: `/api/v1.10/content/recommend` (to use personalise cookie)
 
 ### Parameters (for GET)
 
-```token```: Your assigned API access token (e.g. token=d173c150-7d7b-11e5-884b-16e52c9baef2)
-```max```: (optional) Maximum amount of content in response (e.g. max=10). Default value for this is configurable in the Recommenders screen 
-```type```: (optional) Either img_content or txt_content, depending on whether you want text or image content (e.g. type=txt_content). Default: img_content
-```recommender```: (optional) Specifies the name of the recommender configuration that you want to be used for this request. The configuration name can be set in the recommender behaviour screen (e.g. recommender=primary-config). Default: selects the configuration marked as default, if available, else auto-generates a new default configuration for use.
-```maxprice```: (optional) Integer value, the maximum price of returned content. The actual field may be different, but by default it is using price tag to filter out content. (e.g. maxprice=1000).
-```deals```: (optional) Boolean value, will make the recommender sort output field by deal value (that field needs to be calculated independently)
-```includeMandatory```: (optional) Boolean value, will make the recommender return mandatory content by first
+`token`: Your assigned API access token (e.g. token=d173c150-7d7b-11e5-884b-16e52c9baef2)\
+`max`: (optional) Maximum amount of content in response (e.g. max=10). Default value for this is configurable in the Recommenders screen\
+`type`: (optional) Either img\_content or txt\_content, depending on whether you want text or image content (e.g. type=txt\_content). Default: img\_content\
+`recommender`: (optional) Specifies the name of the recommender configuration that you want to be used for this request. The configuration name can be set in the recommender behaviour screen (e.g. recommender=primary-config). Default: selects the configuration marked as default, if available, else auto-generates a new default configuration for use.\
+`maxprice`: (optional) Integer value, the maximum price of returned content. The actual field may be different, but by default it is using price tag to filter out content. (e.g. maxprice=1000).\
+`deals`: (optional) Boolean value, will make the recommender sort output field by deal value (that field needs to be calculated independently)\
+`includeMandatory`: (optional) Boolean value, will make the recommender return mandatory content by first\
 We can also add tags in JSON body if route is used as POST request
 
 The API will always return with the maximum amount specified (default 6) of the available content (assuming you have uploaded enough content to the content manager).
@@ -40,61 +37,94 @@ If there is not enough recommended and mandatory content to make up the maximum 
 The API will match content tags to a theme generated for a user. It will only match tags with the keys specified in the "Keys to Match" field on the recommender configuration used for this request.
 
 The order in which the API prioritises types of content is:
-  * Mandatory
-  * Forced by inclusions
-  * Recommended
-  * Default
-  * Any at random
+
+* Mandatory
+* Forced by inclusions
+* Recommended
+* Default
+* Any at random
 
 ### Responses
 
 The 1.10 content recommender returns both diagnostic information and content recommendations under a 'result' envelope. Inside this envelope is a 'content' entry which is formatted in the same way as the content from the 1.9 recommender API. For example:
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n    \"result\": {\n        \"content\": [{\n            \"contentType\": \"image/jpg\",\n            \"filename\": \"exterior_at_the_Duva.jpg\",\n            \"tags\": [{\n                \"key\": \"departure\",\n                \"values\": [\"Manchester - Manchester, United Kingdom [MAN]\"]\n            }, {\n                \"key\": \"resort\",\n                \"values\": [\"Puerto Pollensa\"]\n            }, {\n                \"key\": \"boardBasis\",\n                \"values\": [\"Self Catering\"]\n            }, {\n                \"key\": \"duration\",\n                \"values\": [\"14\"]\n            }, {\n                \"key\": \"leaving\",\n                \"values\": [\"07.04.2016\"]\n            }, {\n                \"key\": \"destination\",\n                \"values\": [\"Palma - Majorca, Spain [PMI]\"]\n            }, {\n                \"key\": \"price\",\n                \"values\": [\"342.15\"]\n            }, {\n                \"key\": \"landingUrl\",\n                \"values\": [\"http://www.barrheadtravel.co.uk/HolidayMinerDetail?offerId=3792330122\"]\n            }],\n            \"personalised\": true,\n            \"mandatory\": false,\n            \"landingUrl\": \"http://www.barrheadtravel.co.uk/HolidayMinerDetail?offerId=3792330122\",\n            \"offerCode\": \"3ca49114\",\n            \"deactivated\": false,\n            \"default\": false,\n            \"_id\": \"56301e7187c7cf5a0e718e2a\",\n            \"score\": 1.0,\n            \"img_content_url\": \"http://localhost:8080/api/v1.9/content/exterior_at_the_Duva.jpg?token=barrhead\",\n            \"img_content_name\": \"exterior_at_the_Duva.jpg\"\n        } /* ... */ ],\n    }\n}\n",
-      "language": "json"
+    "result": {
+        "content": [{
+            "contentType": "image/jpg",
+            "filename": "exterior_at_the_Duva.jpg",
+            "tags": [{
+                "key": "departure",
+                "values": ["Manchester - Manchester, United Kingdom [MAN]"]
+            }, {
+                "key": "resort",
+                "values": ["Puerto Pollensa"]
+            }, {
+                "key": "boardBasis",
+                "values": ["Self Catering"]
+            }, {
+                "key": "duration",
+                "values": ["14"]
+            }, {
+                "key": "leaving",
+                "values": ["07.04.2016"]
+            }, {
+                "key": "destination",
+                "values": ["Palma - Majorca, Spain [PMI]"]
+            }, {
+                "key": "price",
+                "values": ["342.15"]
+            }, {
+                "key": "landingUrl",
+                "values": ["http://www.barrheadtravel.co.uk/HolidayMinerDetail?offerId=3792330122"]
+            }],
+            "personalised": true,
+            "mandatory": false,
+            "landingUrl": "http://www.barrheadtravel.co.uk/HolidayMinerDetail?offerId=3792330122",
+            "offerCode": "3ca49114",
+            "deactivated": false,
+            "default": false,
+            "_id": "56301e7187c7cf5a0e718e2a",
+            "score": 1.0,
+            "img_content_url": "http://localhost:8080/api/v1.9/content/exterior_at_the_Duva.jpg?token=barrhead",
+            "img_content_name": "exterior_at_the_Duva.jpg"
+        } /* ... */ ],
     }
-  ]
 }
-[/block]
+```
+
 Examples:
 
-To query the recommender for 10 pieces of content for user 123abc
-``` /api/v1.10/content/recommend/123abc?max=10&token=d173c150-7d7b-11e5-884b-16e52c9baef2 ```
+To query the recommender for 10 pieces of content for user 123abc\
+`/api/v1.10/content/recommend/123abc?max=10&token=d173c150-7d7b-11e5-884b-16e52c9baef2`
 
-To query the recommender for 10 pieces of content for the user making the request (using the personalise cookie)
-``` /api/v1.10/content/recommend?max=10&token=d173c150-7d7b-11e5-884b-16e52c9baef2 ```
-[block:api-header]
-{
-  "title": "Specific Content API"
-}
-[/block]
-Route: ```/api/v1.10/content/query```
+To query the recommender for 10 pieces of content for the user making the request (using the personalise cookie)\
+`/api/v1.10/content/recommend?max=10&token=d173c150-7d7b-11e5-884b-16e52c9baef2`
+
+## Specific Content API
+
+Route: `/api/v1.10/content/query`
 
 ### Parameters
-  * token: Your assigned API Access Token (e.g. token=7dc53df5-703e-49b3-8670-b1c468f47f1f)
-  * type: Either img_content or txt_content, depending on whether you want text or image content (e.g. type=txt_content). Default: img_content.
-  * max: Maximum results per page (e.g. max=50). Default: 10.
-  * Logical operators - $AND operators are evaluated before $OR you can control the order of evaluation explicitly using brackets.
-      * $AND 
-      * $OR
-  * Comparators
-      * ==
-      * !=
 
-Example:
-``` http:/localhost/api/v1.10/content/query?type=IMG_CONTENT&token=the-token&max=1&query=myKey1==myValue1$ANDmyKey2!=myValue2 ```
+* token: Your assigned API Access Token (e.g. token=7dc53df5-703e-49b3-8670-b1c468f47f1f)
+* type: Either img\_content or txt\_content, depending on whether you want text or image content (e.g. type=txt\_content). Default: img\_content.
+* max: Maximum results per page (e.g. max=50). Default: 10.
+* Logical operators - $AND operators are evaluated before $OR you can control the order of evaluation explicitly using brackets.
+  * $AND 
+  * $OR
+* Comparators
+  * \==
+  * !=
+
+Example:\
+`http:/localhost/api/v1.10/content/query?type=IMG_CONTENT&token=the-token&max=1&query=myKey1==myValue1$ANDmyKey2!=myValue2`
 
 You must also have the Origin header set appropriately, here is an example curl request:
 
-``` curl -i -X GET -H "Origin:<Some origin header>" "http:/localhost/api/v1.10/content/query?type=IMG_CONTENT&token=the-token&max=1&query=myKey1==myValue1$ANDmyKey2!=myValue2" ```
-[block:callout]
-{
-  "type": "warning",
-  "title": "Usage Warning",
-  "body": "Very complex queries will of course take longer to complete. If performance is really beginning to suffer it may be worth considering adding extra tags to your content to make the queries to find more simple. $OR queries in particular can being to slow down when a vast amount of content is being queried."
-}
-[/block]
+`curl -i -X GET -H "Origin:<Some origin header>" "http:/localhost/api/v1.10/content/query?type=IMG_CONTENT&token=the-token&max=1&query=myKey1==myValue1$ANDmyKey2!=myValue2"`
+
+> 🚧 Usage Warning
+>
+> Very complex queries will of course take longer to complete. If performance is really beginning to suffer it may be worth considering adding extra tags to your content to make the queries to find more simple. $OR queries in particular can being to slow down when a vast amount of content is being queried.

@@ -10,29 +10,64 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema-1)\n- [Booking Schema](booking-schema-1)\n- [Quote Schema](quote-schema-1)\n- [Complaint Schema](complaint-schema-1)\n- [Enquiry Schema](enquiry-schema-1)\n- [Task Schema](task-schema-1)\n- [Event Schema](event-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema-1)
+> * [Booking Schema](booking-schema-1)
+> * [Quote Schema](quote-schema-1)
+> * [Complaint Schema](complaint-schema-1)
+> * [Enquiry Schema](enquiry-schema-1)
+> * [Task Schema](task-schema-1)
+> * [Event Schema](event-schema-1)
 
-[block:callout]
-{
-  "type": "info",
-  "body": "Please note that Visitor and Client are used interchangeably in Holistic so you may see references to both",
-  "title": "Visitor vs Client"
-}
-[/block]
+> 📘 Visitor vs Client
+>
+> Please note that Visitor and Client are used interchangeably in Holistic so you may see references to both
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"visitor\" : see Client schema\n    },\n    \"bookings\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Booking schema\n      }\n    },\n    \"quotes\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Quotes schema\n      }\n    },\n    \"complaints\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Complaints schema\n      }\n    },\n    \"enquiries\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Enquiries schema\n      }\n    },\n    \"tasks\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Tasks schema\n      }\n    },\n    \"events\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : see Events schema\n      }\n    }\n  }\n}\n",
-      "language": "json"
+  "type" : "object",
+  "properties" : {
+    "visitor" : see Client schema
+    },
+    "bookings" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Booking schema
+      }
+    },
+    "quotes" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Quotes schema
+      }
+    },
+    "complaints" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Complaints schema
+      }
+    },
+    "enquiries" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Enquiries schema
+      }
+    },
+    "tasks" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Tasks schema
+      }
+    },
+    "events" : {
+      "type" : "array",
+      "items" : {
+        "type" : see Events schema
+      }
     }
-  ]
+  }
 }
-[/block]
+```

@@ -2,3 +2,4 @@
 - complaint-create
 - complaint-read
 - complaint-update
+- complaint-delete

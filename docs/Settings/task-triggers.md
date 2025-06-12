@@ -57,7 +57,7 @@ Any words wrapped in double curly braces will be treated as a variable. Variable
 
 **Keyword - Description**
 type - The event type.
-context	 - The event context.
+context - The event context.
 ip - The source IP address for the event.
 useragent - The source user-agent for the event.
 created - The creation date of the event.
@@ -72,7 +72,7 @@ details - A key-value array of event details with values.
       * Mail 
       * Occasion 
       * Other 
-  * Description  - task description, supports [variables](/docs/task-triggers#section-description-variables)
+  * Description - task description, supports [variables](/docs/task-triggers#section-description-variables)
   * Issue Type - choose if this is a task, complaint or enquiry trigger 
   * Assignee Type 
       * Manual - chose a person or team to assign the task from the task trigger to, or leave it to assign nobody
@@ -111,8 +111,8 @@ For trail.js events, you have the entire event and the entire visitor,the more i
 
   * type
   * context
-  * details.<anything that was put into details> e.g. details.somedetails
-  * tags.<anything that was in tags>, e.g. tags.destination, ip, userAgent, sessionId, url
+  * details.&lt;anything that was put into details&gt; e.g. details.somedetails
+  * tags.&lt;anything that was in tags&gt;, e.g. tags.destination, ip, userAgent, sessionId, url
 
 ### Visitors on events
   * visitor.longId

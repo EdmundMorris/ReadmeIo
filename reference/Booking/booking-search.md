@@ -15,13 +15,10 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Date Formats"
-}
-[/block]
+## Date Formats
+
 For dates use the following format
 
-2021-04-25:: - all dates after 25th
-::2021-04-25 - all dates before 25th
+2021-04-25:: - all dates after 25th\
+::2021-04-25 - all dates before 25th\
 2021-04-25::2021-04-30 - all dates between 25th and 30th

@@ -11,57 +11,52 @@ next:
   description: ''
 ---
 When you first log into CRM you are presented with your dashboard displaying various widgets. Your view of your dashboard will depend on what role/permission level you log into CRM as. For example if you log in at CEO level your performance and profit graphs will reflect organisation as a whole. 
-[block:api-header]
-{
-  "type": "basic",
-  "title": "Task and Quotes Widget"
-}
-[/block]
+
+## Task and Quotes Widget
+
 This widget will show two main tabs
 
-Tasks - all the tasks which have a due date of today
+Tasks - all the tasks which have a due date of today\
 Quote - the 5 quotes you have created most recently
-[block:api-header]
-{
-  "title": "Message Board"
-}
-[/block]
+
+## Message Board
+
 The message board is a internal company message board where users can post messages for the whole company to see. Messages may be used for internal announcements such as special offers being pushed or telephone systems being down at lunchtime. 
 
 Users can - 
+
 * Add a message
 * Edit a message
 * Delete a message from the message board
-[block:api-header]
-{
-  "title": "External Links"
-}
-[/block]
+
+## External Links
+
 External links allows you to navigate easily from the CRM to any external links you wish to add to the dashboard.  External links appear as coloured boxes in the widget you can click on to link to the external link. 
 
 Users can 
+
 * Add an external link
 * Edit an external link
 * Delete an external link 
 
 When adding an external link the user inputs the name, URL and colour the want the box to appear on the dashboard. 
-[block:api-header]
-{
-  "title": "Performance Graph"
-}
-[/block]
+
+## Performance Graph
+
 The performance widget displays two graphs, one for revenue and one for profit. Depending on permissions you can view the graphs at Business, Team or User level. 
 
-  * Business level displays the sum of all bookings in an organisation
-  * Team level displays the sum of all bookings made by members of a team
-  * User level displays the sum of all bookings made by the one user
+* Business level displays the sum of all bookings in an organisation
+* Team level displays the sum of all bookings made by members of a team
+* User level displays the sum of all bookings made by the one user
 
 Users with the ‘Admin’ role have permissions to view the graphs at 
+
 * Business level 
 * Team level
 * User level
 
 Users who are a team leader can view the Performance graphs at 
+
 * Team level for all teams that you lead
 * User level for all users who are members of a team you lead, including yourself
 

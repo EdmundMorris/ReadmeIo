@@ -12,9 +12,9 @@ next:
 ---
 The Holistic E-Commerce system consists of 6 core modules:
 
-  * CMS
-  * CRM
-  * Marketing
-  * Reports
-  * Personalise
-  * Ad Builder
+* CMS
+* CRM
+* Marketing
+* Reports
+* Personalise
+* Ad Builder

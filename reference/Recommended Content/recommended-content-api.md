@@ -27,8 +27,8 @@ The API will match content tags to a theme generated for a user. It will only ma
 
 The order in which the API prioritises types of content is:
 
-  * Mandatory
-  * Forced by inclusions
-  * Recommended
-  * Default
-  * Any at random
+* Mandatory
+* Forced by inclusions
+* Recommended
+* Default
+* Any at random

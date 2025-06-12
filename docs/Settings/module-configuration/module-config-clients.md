@@ -10,11 +10,8 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Clients Settings"
-}
-[/block]
+## Clients Settings
+
 ### Client List Configuration
 
 Configure what is shown in the client list screen

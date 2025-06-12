@@ -10,12 +10,8 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "type": "basic",
-  "title": "Notifications"
-}
-[/block]
+## Notifications
+
 All a user’s notifications can be found by clicking the bell icon on the sidebar menu. Here you can view all your notifications. 
 
 You can mark all as read, which will remove all notifications present in this panel.

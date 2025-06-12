@@ -11,12 +11,13 @@ next:
   description: ''
 ---
 Deletes are irreversible and delete the following relating to the client:
-  * client / visitor info
-  * client / visitor notes
-  * advanced passenger info
-  * bookings
-  * quotes
-  * complaints
-  * enquiries
-  * tasks
-  * events
+
+* client / visitor info
+* client / visitor notes
+* advanced passenger info
+* bookings
+* quotes
+* complaints
+* enquiries
+* tasks
+* events

@@ -16,111 +16,455 @@ Bookings extends Quotes, so all fields of quote, and list CSVs are available –
 
 In addition, the following fields are available:
 
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Number",
-    "2-1": "Number",
-    "3-1": "Number",
-    "4-1": "Number",
-    "5-1": "Number",
-    "0-2": "A unique way of identifying the booking (Will not be used by CRM)",
-    "1-2": "The quote that this booking is for",
-    "6-2": "CANCELLED | CONFIRMED | OPTIONED | UNKNOWN",
-    "1-0": "QuoteUnique",
-    "2-0": "Cost",
-    "3-0": "Paid",
-    "4-0": "Due",
-    "5-0": "Margin",
-    "6-0": "Status",
-    "7-0": "Source",
-    "8-0": "Rebooked"
-  },
-  "cols": 3,
-  "rows": 9
-}
-[/block]
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A unique way of identifying the booking (Will not be used by CRM)
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The quote that this booking is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Paid
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Due
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Status
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        CANCELLED | CONFIRMED | OPTIONED | UNKNOWN
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Source
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Rebooked
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## BookingReceipts (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "BookingReference",
-    "1-0": "AuthorEmail",
-    "2-0": "Date",
-    "3-0": "Type",
-    "4-0": "Value",
-    "5-0": "Comment",
-    "6-0": "Reference",
-    "7-0": "AuthorisationCode",
-    "3-1": "Text",
-    "4-1": "Number",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "4-2": "",
-    "2-2": "DD/MM/YYYY",
-    "2-1": "DateTime",
-    "1-1": "Text",
-    "1-2": "Email of a user in the system",
-    "0-2": "Booking reference to link the receipt to the booking",
-    "0-1": "ID"
-  },
-  "cols": 3,
-  "rows": 8
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        BookingReference
+      </td>
+
+      <td>
+        ID
+      </td>
+
+      <td>
+        Booking reference to link the receipt to the booking
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        AuthorEmail
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Email of a user in the system
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Date
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Value
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comment
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        AuthorisationCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## BookingPayments (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-2": "Booking reference to link the receipt to the booking",
-    "0-1": "ID",
-    "0-0": "BookingReference",
-    "1-0": "ComponentType",
-    "2-0": "SupplierReference",
-    "3-0": "SupplierCode",
-    "4-0": "Amount",
-    "5-0": "Commission",
-    "6-0": "VATValue",
-    "7-0": "VATCode",
-    "8-0": "Date",
-    "9-0": "Comment",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Number",
-    "7-1": "Text",
-    "5-1": "Number",
-    "6-1": "Number",
-    "8-1": "DateTime",
-    "8-2": "DD/MM/YYYY",
-    "9-1": "Text"
-  },
-  "cols": 3,
-  "rows": 10
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        BookingReference
+      </td>
+
+      <td>
+        ID
+      </td>
+
+      <td>
+        Booking reference to link the receipt to the booking
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ComponentType
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierReference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Amount
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Commission
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        VATValue
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        VATCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Date
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comment
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 On top of the base booking record, the following can be imported with a "Booking Unique" and the same fields as quotes
 
-  * BookingAccommodation (Optional)
-  * BookingFlights (Optional)
-  * BookingTransfers (Optional)  
-  * BookingExtras (Optional)
-  * BookingTours (Optional)
-  * BookingCarHire (Optional)
-  * BookingNotes (Optional)
-  * BookingPassengers (Optional)
+* BookingAccommodation (Optional)
+* BookingFlights (Optional)
+* BookingTransfers (Optional)  
+* BookingExtras (Optional)
+* BookingTours (Optional)
+* BookingCarHire (Optional)
+* BookingNotes (Optional)
+* BookingPassengers (Optional)

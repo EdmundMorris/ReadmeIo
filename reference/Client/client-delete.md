@@ -13,10 +13,6 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "We do not support deletion using any fields other than _id. If you want to delete using another field such as e-mail address then please use the client search endpoint to find the corresponding _id field.",
-  "title": "Delete requests require the _id field"
-}
-[/block]
+> 📘 Delete requests require the \_id field
+>
+> We do not support deletion using any fields other than \_id. If you want to delete using another field such as e-mail address then please use the client search endpoint to find the corresponding \_id field.

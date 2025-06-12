@@ -10,11 +10,8 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Clients Settings"
-}
-[/block]
+## Clients Settings
+
 ### Client Creation Configuration
 
 Configure what is shown / mandatory on Create New Client dialogue

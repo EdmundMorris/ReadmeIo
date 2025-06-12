@@ -36,14 +36,12 @@ next:
 
 Used on the Client email builds.
 
-
-
 Used in the Client & Enquiry email builds.
 
 | Enquiry Fields         | Description |
 | :--------------------- | :---------- |
 | {{enquiryAssignee}}    |             |
-| {{enquiryCategory}     |             |
+| {{enquiryCategory}}    |             |
 | {{enquiryDueDate}}     |             |
 | {{enquiryCreatedDate}} |             |
 | {{host}}               |             |
@@ -77,7 +75,7 @@ Used in The Client & Quote email builds
 | {{quoteLink}}                                             |             |
 | {{host}}                                                  |             |
 
-Used on the Client & Booking  email builds. 
+Used on the Client & Booking email builds.
 
 | Booking Fields                                              | Description |
 | :---------------------------------------------------------- | :---------- |
@@ -102,7 +100,6 @@ Used on the Client & Booking  email builds.
 | {{bookingBookingIdOrReference}}                             |             |
 | {{bookingTotalPaxCount}}                                    |             |
 | {{bookingAdults}}                                           |             |
-| {{bookingChildren}}                                         |             |
 | {{bookingChildren}}                                         |             |
 | {{bookingPets}}                                             |             |
 | {{bookingExtras}}                                           |             |

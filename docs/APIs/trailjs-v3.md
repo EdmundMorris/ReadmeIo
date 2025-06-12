@@ -14,7 +14,7 @@ next:
 
 ## Adding TrailJS
 
-Copy the following script and paste it as close to the opening `<head>` tag as possible on every page of your website, replacing HOLISTIC_URL and UID_XXXX with your unique values:
+Copy the following script and paste it as close to the opening `<head>` tag as possible on every page of your website, replacing HOLISTIC\_URL and UID\_XXXX with your unique values:
 
 ```html
 <!-- TrailJS -->
@@ -33,23 +33,25 @@ trail.send(type, context, data);
 
 #### Required Arguments
 
-| Property | Type | Description |
-|---|---|---|
-| type | string | The **type** argument specifies the type of action performed *(eg. 'searched')*. |
-| context | string | The **context** argument specifies the context of the type *(eg. 'flights')*. |
+| Property | Type   | Description                                                                      |
+| -------- | ------ | -------------------------------------------------------------------------------- |
+| type     | string | The **type** argument specifies the type of action performed *(eg. 'searched')*. |
+| context  | string | The **context** argument specifies the context of the type *(eg. 'flights')*.    |
 
 #### Optional Parameters
 
-| Property | Type | Description |
-|---|---|---|
-| data | object | The **data** argument assigns additional data to the activity. |
+| Property | Type   | Description                                                    |
+| -------- | ------ | -------------------------------------------------------------- |
+| data     | object | The **data** argument assigns additional data to the activity. |
 
 #### HTML Example
+
 ```html
 <a href="/about-us" onclick="trail.send('viewed', 'www.example.com/about-us');">About us</a>
 ```
 
 #### JS Example
+
 ```javascript
 var data = {
   tags: { 
@@ -75,8 +77,8 @@ The `POST` request requires the `token=xxx` header to pass the access token.
 
 Optional HTTP headers are:
 
-- userId - identifies the visitor, good for logged in visitors
-- personalise_cookie - identifies the visitor, good for visitors that do not log in
+* userId - identifies the visitor, good for logged in visitors
+* personalise\_cookie - identifies the visitor, good for visitors that do not log in
 
 The JSON body structure is:
 
@@ -113,16 +115,16 @@ String contactNumber; will be saved as other phone number
 
 Here are our suggested event types
 
-| Event type | Description |
-| --- | --- |
-| searched | User executes a search (usually /search) |
-| viewed | User follows a hyperlink (in-page action) |
-| authenticated | User logs in or provides identity details (login page) |
-| downloaded | User downloads a file (in-page action) |
-| posted | User submits content (form submission) |
-| favourited | User favourites content (in-page action) |
-| added to basket | User adds a product to his/her basket (basket page) |
-| purchased | User commits to a purchase (booking confirmation page) |
+| Event type      | Description                                            |
+| --------------- | ------------------------------------------------------ |
+| searched        | User executes a search (usually /search)               |
+| viewed          | User follows a hyperlink (in-page action)              |
+| authenticated   | User logs in or provides identity details (login page) |
+| downloaded      | User downloads a file (in-page action)                 |
+| posted          | User submits content (form submission)                 |
+| favourited      | User favourites content (in-page action)               |
+| added to basket | User adds a product to his/her basket (basket page)    |
+| purchased       | User commits to a purchase (booking confirmation page) |
 
 This is an example of how to structure the data object:
 
@@ -177,25 +179,22 @@ trail = (function(w, h, i) {
 })(window, 'www.holisticurl.com', 'UID-XXXX');
 ```
 
+# Use Cases
 
-
-
-#Use Cases
- 
 Ultimately we would like to track
-  * Homepage views
-  * Page views by category
-  * Searches (with search details)
-  * Bookings
-  * Enquiries
-  * Sign-ups (newsletter etc)
 
+* Homepage views
+* Page views by category
+* Searches (with search details)
+* Bookings
+* Enquiries
+* Sign-ups (newsletter etc)
 
 However the primary use case is to instrument the enquiries and contact us forms to begin populating Holistic with leads data for the proof of concept. Other typical use cases include:
 
-  * UC1 - find out at which points around the website a visitor is most likely to leave the site
-  * UC2 - find out what events make people most likely to purchase
-  * UC3 - look at the how single person bookers differ in the way they interact with the website from other “segments” (2 person, family, etc)
-  * UC4 - email a user who abandons their purchase (may need extra tracking for this)
-  * UC5 - use Visitor Segmentation to find lists of people who have an interest in certain categories, a good example of this might be all people who have children in a search, who show an interest in Christmas offers - email them an exclusive package
-  * UC6 - personalised banners on the website, advertising events to certain segments of people
+* UC1 - find out at which points around the website a visitor is most likely to leave the site
+* UC2 - find out what events make people most likely to purchase
+* UC3 - look at the how single person bookers differ in the way they interact with the website from other “segments” (2 person, family, etc)
+* UC4 - email a user who abandons their purchase (may need extra tracking for this)
+* UC5 - use Visitor Segmentation to find lists of people who have an interest in certain categories, a good example of this might be all people who have children in a search, who show an interest in Christmas offers - email them an exclusive package
+* UC6 - personalised banners on the website, advertising events to certain segments of people

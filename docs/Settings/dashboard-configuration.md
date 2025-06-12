@@ -15,28 +15,15 @@ Dashboard configuration allows users to set up user level and organisation level
 You can choose if you are editing user or organisation dashboards in the top right of the page.
 
 The widgets are described on the [Dashboard](doc:dashboard) guide.
-[block:api-header]
-{
-  "title": "Setting up a Dashboard"
-}
-[/block]
+
+## Setting up a Dashboard
+
 When setting up a dashboard you will see 8 tiles divided up into 2 rows of 4 tiles each, each tile has its own dropdown menu.
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/9f687c8-Dashboard.png",
-        "Dashboard.png",
-        1901,
-        814,
-        "#f1f5f8"
-      ],
-      "caption": "Dashboard Layout"
-    }
-  ]
-}
-[/block]
+
+<Image title="Dashboard.png" alt={1901} src="https://files.readme.io/9f687c8-Dashboard.png">
+  Dashboard Layout
+</Image>
+
 The dropdown menu consists of widgets that can be put on the dashboard showing widget name + size (Single or Double).
 
 Widgets can be different sizes Single or Double. Single widget take up 1 tile and double takes up 2 tiles.

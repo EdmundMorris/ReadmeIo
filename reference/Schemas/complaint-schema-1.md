@@ -10,21 +10,317 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema)\n- [Booking Schema](booking-schema)\n- [Quote Schema](quote-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema)
+> * [Booking Schema](booking-schema)
+> * [Quote Schema](quote-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n    \"id\": \"urn:jsonschema:models:Complaint\",\n    \"properties\": {\n        \"assignee\": {\n            \"type\": \"objectId\"\n        },\n        \"assigneeTeam\": {\n            \"id\": \"urn:jsonschema:models:team:Team\",\n            \"properties\": {\n                \"association\": {\n                    \"$ref\": \"urn:jsonschema:models:Association\",\n                    \"type\": \"object\"\n                },\n                \"id\": {\n                    \"type\": \"objectId\"\n                },\n                \"lastEdited\": {\n                    \"type\": \"timestamp-millis\"\n                },\n                \"leaders\": {\n                    \"items\": {\n                        \"type\": \"objectId\"\n                    },\n                    \"type\": \"array\"\n                },\n                \"members\": {\n                    \"items\": {\n                        \"type\": \"objectId\"\n                    },\n                    \"type\": \"array\"\n                },\n                \"name\": {\n                    \"type\": \"string\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"associatedComplaintCount\": {\n            \"type\": \"integer\"\n        },\n        \"association\": {\n            \"id\": \"urn:jsonschema:models:Association\",\n            \"properties\": {\n                \"organisation\": {\n                    \"type\": \"string\"\n                },\n                \"organisationId\": {\n                    \"type\": \"objectId\"\n                },\n                \"owner\": {\n                    \"type\": \"string\"\n                },\n                \"ownerId\": {\n                    \"type\": \"objectId\"\n                }\n            },\n            \"type\": \"object\"\n        },\n        \"author\": {\n            \"type\": \"objectId\"\n        },\n        \"booking\": see Booking schema,\n        \"brandIds\": {\n            \"items\": {\n                \"type\": \"objectId\"\n            },\n            \"type\": \"array\"\n        },\n        \"brandRestrictionId\": {\n            \"items\": {\n                \"type\": \"objectId\"\n            },\n            \"type\": \"array\"\n        },\n        \"category\": {\n            \"type\": \"string\"\n        },\n        \"channel\": {\n            \"type\": \"string\"\n        },\n        \"closed\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"components\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:complaint:ComplaintComponent\",\n                \"properties\": {\n                    \"created\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"createdBy\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"description\": {\n                        \"type\": \"string\"\n                    },\n                    \"endDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"id\": {\n                        \"type\": \"string\"\n                    },\n                    \"knownProblemReference\": {\n                        \"type\": \"string\"\n                    },\n                    \"startDate\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"supplier\": {\n                        \"$ref\": \"urn:jsonschema:models:Supplier\",\n                        \"type\": \"object\"\n                    },\n                    \"title\": {\n                        \"type\": \"string\"\n                    },\n                    \"updated\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"updatedBy\": {\n                        \"type\": \"objectId\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"created\": {\n            \"type\": \"antimestamp-millisy\"\n        },\n        \"description\": {\n            \"type\": \"string\"\n        },\n        \"due\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"dueStatus\": {\n            \"enum\": [\n                \"RED\",\n                \"AMBER\",\n                \"GREEN\"\n            ],\n            \"type\": \"string\"\n        },\n        \"id\": {\n            \"type\": \"objectId\"\n        },\n        \"knownProblem\": {\n            \"type\": \"boolean\"\n        },\n        \"masterCountry\": {\n            \"type\": \"string\"\n        },\n        \"modified\": {\n            \"type\": \"timestamp-millis\"\n        },\n        \"notes\": {\n            \"items\": {\n                \"id\": \"urn:jsonschema:models:Note\",\n                \"properties\": {\n                    \"attachmentDescription\": {\n                        \"type\": \"string\"\n                    },\n                    \"author\": {\n                        \"type\": \"objectId\"\n                    },\n                    \"content\": {\n                        \"type\": \"string\"\n                    },\n                    \"created\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"expires\": {\n                        \"type\": \"timestamp-millis\"\n                    },\n                    \"id\": {\n                        \"type\": \"string\"\n                    },\n                    \"important\": {\n                        \"type\": \"boolean\"\n                    },\n                    \"previousVersions\": {\n                        \"items\": {\n                            \"id\": \"urn:jsonschema:models:BaseNote\",\n                            \"properties\": {\n                                \"author\": {\n                                    \"type\": \"objectId\"\n                                },\n                                \"content\": {\n                                    \"type\": \"string\"\n                                },\n                                \"created\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"expires\": {\n                                    \"type\": \"timestamp-millis\"\n                                },\n                                \"important\": {\n                                    \"type\": \"boolean\"\n                                },\n                                \"previousVersions\": {\n                                    \"items\": {\n                                        \"$ref\": \"urn:jsonschema:models:BaseNote\",\n                                        \"type\": \"object\"\n                                    },\n                                    \"type\": \"array\"\n                                },\n                                \"title\": {\n                                    \"type\": \"string\"\n                                }\n                            },\n                            \"type\": \"object\"\n                        },\n                        \"type\": \"array\"\n                    },\n                    \"title\": {\n                        \"type\": \"string\"\n                    }\n                },\n                \"type\": \"object\"\n            },\n            \"type\": \"array\"\n        },\n        \"originatingIssueTrigger\": {\n            \"type\": \"objectId\"\n        },\n        \"preDeparture\": {\n            \"type\": \"boolean\"\n        },\n        \"preferences\": {\n            \"additionalProperties\": {\n                \"items\": {\n                    \"type\": \"string\"\n                },\n                \"type\": \"array\"\n            },\n            \"type\": \"object\"\n        },\n        \"previousVisitor\": {\n            \"type\": \"objectId\"\n        },\n        \"priority\": {\n            \"enum\": [\n                \"HIGHEST\",\n                \"HIGH\",\n                \"MEDIUM\",\n                \"LOW\",\n                \"LOWEST\"\n            ],\n            \"type\": \"string\"\n        },\n        \"quote\": see Quote schema,\n        \"reference\": {\n            \"type\": \"string\"\n        },\n        \"resolutionCode\": {\n            \"type\": \"string\"\n        },\n        \"source\": {\n            \"type\": \"string\"\n        },\n        \"stage\": {\n            \"enum\": [\n                \"STAGE1\",\n                \"STAGE2\",\n                \"STAGE3\",\n                \"STAGE4\",\n                \"STAGE5\",\n                \"STAGE6\",\n                \"STAGE7\",\n                \"STAGE8\",\n                \"STAGE9\",\n                \"STAGE10\"\n            ],\n            \"type\": \"string\"\n        },\n        \"state\": {\n            \"enum\": [\n                \"OPEN\",\n                \"WAITING\",\n                \"CLOSED\",\n                \"COMPLETE\"\n            ],\n            \"type\": \"string\"\n        },\n        \"subSource\": {\n            \"type\": \"string\"\n        },\n        \"supplier\": {\n            \"$ref\": \"urn:jsonschema:models:Supplier\",\n            \"type\": \"object\"\n        },\n        \"teamAutoAllocate\": {\n            \"type\": \"boolean\"\n        },\n        \"title\": {\n            \"type\": \"string\"\n        },\n        \"type\": {\n            \"type\": \"string\"\n        },\n        \"visitor\": see Client schema\n    },\n    \"type\": \"object\"\n}",
-      "language": "json"
-    }
-  ]
+    "id": "urn:jsonschema:models:Complaint",
+    "properties": {
+        "assignee": {
+            "type": "objectId"
+        },
+        "assigneeTeam": {
+            "id": "urn:jsonschema:models:team:Team",
+            "properties": {
+                "association": {
+                    "$ref": "urn:jsonschema:models:Association",
+                    "type": "object"
+                },
+                "id": {
+                    "type": "objectId"
+                },
+                "lastEdited": {
+                    "type": "timestamp-millis"
+                },
+                "leaders": {
+                    "items": {
+                        "type": "objectId"
+                    },
+                    "type": "array"
+                },
+                "members": {
+                    "items": {
+                        "type": "objectId"
+                    },
+                    "type": "array"
+                },
+                "name": {
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "associatedComplaintCount": {
+            "type": "integer"
+        },
+        "association": {
+            "id": "urn:jsonschema:models:Association",
+            "properties": {
+                "organisation": {
+                    "type": "string"
+                },
+                "organisationId": {
+                    "type": "objectId"
+                },
+                "owner": {
+                    "type": "string"
+                },
+                "ownerId": {
+                    "type": "objectId"
+                }
+            },
+            "type": "object"
+        },
+        "author": {
+            "type": "objectId"
+        },
+        "booking": see Booking schema,
+        "brandIds": {
+            "items": {
+                "type": "objectId"
+            },
+            "type": "array"
+        },
+        "brandRestrictionId": {
+            "items": {
+                "type": "objectId"
+            },
+            "type": "array"
+        },
+        "category": {
+            "type": "string"
+        },
+        "channel": {
+            "type": "string"
+        },
+        "closed": {
+            "type": "timestamp-millis"
+        },
+        "components": {
+            "items": {
+                "id": "urn:jsonschema:models:complaint:ComplaintComponent",
+                "properties": {
+                    "created": {
+                        "type": "timestamp-millis"
+                    },
+                    "createdBy": {
+                        "type": "timestamp-millis"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "endDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "id": {
+                        "type": "string"
+                    },
+                    "knownProblemReference": {
+                        "type": "string"
+                    },
+                    "startDate": {
+                        "type": "timestamp-millis"
+                    },
+                    "supplier": {
+                        "$ref": "urn:jsonschema:models:Supplier",
+                        "type": "object"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "updated": {
+                        "type": "timestamp-millis"
+                    },
+                    "updatedBy": {
+                        "type": "objectId"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "created": {
+            "type": "antimestamp-millisy"
+        },
+        "description": {
+            "type": "string"
+        },
+        "due": {
+            "type": "timestamp-millis"
+        },
+        "dueStatus": {
+            "enum": [
+                "RED",
+                "AMBER",
+                "GREEN"
+            ],
+            "type": "string"
+        },
+        "id": {
+            "type": "objectId"
+        },
+        "knownProblem": {
+            "type": "boolean"
+        },
+        "masterCountry": {
+            "type": "string"
+        },
+        "modified": {
+            "type": "timestamp-millis"
+        },
+        "notes": {
+            "items": {
+                "id": "urn:jsonschema:models:Note",
+                "properties": {
+                    "attachmentDescription": {
+                        "type": "string"
+                    },
+                    "author": {
+                        "type": "objectId"
+                    },
+                    "content": {
+                        "type": "string"
+                    },
+                    "created": {
+                        "type": "timestamp-millis"
+                    },
+                    "expires": {
+                        "type": "timestamp-millis"
+                    },
+                    "id": {
+                        "type": "string"
+                    },
+                    "important": {
+                        "type": "boolean"
+                    },
+                    "previousVersions": {
+                        "items": {
+                            "id": "urn:jsonschema:models:BaseNote",
+                            "properties": {
+                                "author": {
+                                    "type": "objectId"
+                                },
+                                "content": {
+                                    "type": "string"
+                                },
+                                "created": {
+                                    "type": "timestamp-millis"
+                                },
+                                "expires": {
+                                    "type": "timestamp-millis"
+                                },
+                                "important": {
+                                    "type": "boolean"
+                                },
+                                "previousVersions": {
+                                    "items": {
+                                        "$ref": "urn:jsonschema:models:BaseNote",
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                },
+                                "title": {
+                                    "type": "string"
+                                }
+                            },
+                            "type": "object"
+                        },
+                        "type": "array"
+                    },
+                    "title": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "originatingIssueTrigger": {
+            "type": "objectId"
+        },
+        "preDeparture": {
+            "type": "boolean"
+        },
+        "preferences": {
+            "additionalProperties": {
+                "items": {
+                    "type": "string"
+                },
+                "type": "array"
+            },
+            "type": "object"
+        },
+        "previousVisitor": {
+            "type": "objectId"
+        },
+        "priority": {
+            "enum": [
+                "HIGHEST",
+                "HIGH",
+                "MEDIUM",
+                "LOW",
+                "LOWEST"
+            ],
+            "type": "string"
+        },
+        "quote": see Quote schema,
+        "reference": {
+            "type": "string"
+        },
+        "resolutionCode": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string"
+        },
+        "stage": {
+            "enum": [
+                "STAGE1",
+                "STAGE2",
+                "STAGE3",
+                "STAGE4",
+                "STAGE5",
+                "STAGE6",
+                "STAGE7",
+                "STAGE8",
+                "STAGE9",
+                "STAGE10"
+            ],
+            "type": "string"
+        },
+        "state": {
+            "enum": [
+                "OPEN",
+                "WAITING",
+                "CLOSED",
+                "COMPLETE"
+            ],
+            "type": "string"
+        },
+        "subSource": {
+            "type": "string"
+        },
+        "supplier": {
+            "$ref": "urn:jsonschema:models:Supplier",
+            "type": "object"
+        },
+        "teamAutoAllocate": {
+            "type": "boolean"
+        },
+        "title": {
+            "type": "string"
+        },
+        "type": {
+            "type": "string"
+        },
+        "visitor": see Client schema
+    },
+    "type": "object"
 }
-[/block]
+```

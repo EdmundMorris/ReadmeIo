@@ -10,21 +10,283 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema-1)\n- [Complaint Schema](complaint-schema-1)\n- [Enquiry Schema](enquiry-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema-1)
+> * [Complaint Schema](complaint-schema-1)
+> * [Enquiry Schema](enquiry-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"id\" : {\n      \"type\" : \"objectId\"\n    },\n    \"assignee\" : {\n      \"type\" : \"objectId\"\n    },\n    \"author\" : {\n      \"type\" : \"objectId\"\n    },\n    \"association\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"owner\" : {\n          \"type\" : \"string\"\n        },\n        \"ownerId\" : {\n          \"type\" : \"objectId\"\n        },\n        \"organisation\" : {\n          \"type\" : \"string\"\n        },\n        \"organisationId\" : {\n          \"type\" : \"objectId\"\n        }\n      }\n    },\n    \"visitor\" : see Client schema\n    \"assigneeTeam\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"id\" : {\n          \"type\" : \"objectId\"\n        },\n        \"association\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"owner\" : {\n              \"type\" : \"string\"\n            },\n            \"ownerId\" : {\n              \"type\" : \"objectId\"\n            },\n            \"organisation\" : {\n              \"type\" : \"string\"\n            },\n            \"organisationId\" : {\n              \"type\" : \"objectId\"\n            }\n          }\n        },\n        \"name\" : {\n          \"type\" : \"string\"\n        },\n        \"leaders\" : {\n          \"type\" : \"array\",\n          \"items\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"_id\" : {\n                \"type\" : \"objectId\"\n              },\n              \"email\" : {\n                \"type\" : \"string\"\n              },\n              \"fullName\" : {\n                \"type\" : \"string\"\n              },\n              \"primary\" : {\n                \"type\" : \"boolean\",\n                \"required\" : true\n              },\n              \"roles\" : {\n                \"type\" : \"array\",\n                \"items\" : {\n                  \"type\" : \"object\",\n                  \"properties\" : {\n                    \"_id\" : {\n                      \"type\" : \"objectId\"\n                    },\n                    \"roleName\" : {\n                      \"type\" : \"string\"\n                    },\n                    \"permissions\" : {\n                      \"type\" : \"array\",\n                      \"items\" : {\n                        \"type\" : \"string\"\n                      }\n                    },\n                    \"defaultRole\" : {\n                      \"type\" : \"boolean\",\n                      \"required\" : true\n                    }\n                  }\n                }\n              },\n              \"settings\" : {\n                \"type\" : \"object\"\n              },\n              \"lastActive\" : {\n                \"type\" : \"timestamp-millis\"\n              },\n              \"brands\" : {\n                \"type\" : \"array\",\n                \"items\" : {\n                  \"type\" : \"objectId\"\n                }\n              },\n              \"importerUnique\" : {\n                \"type\" : \"string\"\n              }\n            }\n          }\n        },\n        \"members\" : {\n          \"type\" : \"array\",\n          \"items\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"_id\" : {\n                \"type\" : \"objectId\"\n              },\n              \"email\" : {\n                \"type\" : \"string\"\n              },\n              \"fullName\" : {\n                \"type\" : \"string\"\n              },\n              \"primary\" : {\n                \"type\" : \"boolean\",\n                \"required\" : true\n              },\n              \"roles\" : {\n                \"type\" : \"array\",\n                \"items\" : {\n                  \"type\" : \"object\",\n                  \"properties\" : {\n                    \"_id\" : {\n                      \"type\" : \"objectId\"\n                    },\n                    \"roleName\" : {\n                      \"type\" : \"string\"\n                    },\n                    \"permissions\" : {\n                      \"type\" : \"array\",\n                      \"items\" : {\n                        \"type\" : \"string\"\n                      }\n                    },\n                    \"defaultRole\" : {\n                      \"type\" : \"boolean\",\n                      \"required\" : true\n                    }\n                  }\n                }\n              },\n              \"settings\" : {\n                \"type\" : \"object\"\n              },\n              \"lastActive\" : {\n                \"type\" : \"timestamp-millis\"\n              },\n              \"brands\" : {\n                \"type\" : \"array\",\n                \"items\" : {\n                  \"type\" : \"objectId\"\n                }\n              },\n              \"importerUnique\" : {\n                \"type\" : \"string\"\n              }\n            }\n          }\n        },\n        \"lastEdited\" : {\n          \"type\" : \"timestamp-millis\"\n        }\n      }\n    },\n    \"previousVisitor\" : {\n      \"type\" : \"objectId\"\n    },\n    \"state\" : {\n      \"type\" : \"string\",\n      \"enum\" : [ \"OPEN\", \"WAITING\", \"CLOSED\", \"COMPLETE\" ]\n    },\n    \"type\" : {\n      \"type\" : \"string\"\n    },\n    \"channel\" : {\n      \"type\" : \"string\"\n    },\n    \"title\" : {\n      \"type\" : \"string\"\n    },\n    \"description\" : {\n      \"type\" : \"string\"\n    },\n    \"source\" : {\n      \"type\" : \"string\"\n    },\n    \"subSource\" : {\n      \"type\" : \"string\"\n    },\n    \"created\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"modified\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"due\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"closed\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"notes\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"created\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"expires\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"author\" : {\n            \"type\" : \"objectId\"\n          },\n          \"title\" : {\n            \"type\" : \"string\"\n          },\n          \"content\" : {\n            \"type\" : \"string\"\n          },\n          \"important\" : {\n            \"type\" : \"boolean\",\n            \"required\" : true\n          },\n          \"id\" : {\n            \"type\" : \"string\"\n          }\n        }\n      }\n    },\n    \"brandIds\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"objectId\"\n      }\n    },\n    \"brandRestrictionId\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"objectId\"\n      }\n    },\n    \"resolutionCode\" : {\n      \"type\" : \"string\"\n    },\n    \"target\" : {\n      \"type\" : \"string\"\n    },\n    \"complaint\" : see Complaint schema\n    \"enquiry\" : see Enquiry schema\n  }\n}\n",
-      "language": "json"
-    }
-  ]
+  "type" : "object",
+  "properties" : {
+    "id" : {
+      "type" : "objectId"
+    },
+    "assignee" : {
+      "type" : "objectId"
+    },
+    "author" : {
+      "type" : "objectId"
+    },
+    "association" : {
+      "type" : "object",
+      "properties" : {
+        "owner" : {
+          "type" : "string"
+        },
+        "ownerId" : {
+          "type" : "objectId"
+        },
+        "organisation" : {
+          "type" : "string"
+        },
+        "organisationId" : {
+          "type" : "objectId"
+        }
+      }
+    },
+    "visitor" : see Client schema
+    "assigneeTeam" : {
+      "type" : "object",
+      "properties" : {
+        "id" : {
+          "type" : "objectId"
+        },
+        "association" : {
+          "type" : "object",
+          "properties" : {
+            "owner" : {
+              "type" : "string"
+            },
+            "ownerId" : {
+              "type" : "objectId"
+            },
+            "organisation" : {
+              "type" : "string"
+            },
+            "organisationId" : {
+              "type" : "objectId"
+            }
+          }
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "leaders" : {
+          "type" : "array",
+          "items" : {
+            "type" : "object",
+            "properties" : {
+              "_id" : {
+                "type" : "objectId"
+              },
+              "email" : {
+                "type" : "string"
+              },
+              "fullName" : {
+                "type" : "string"
+              },
+              "primary" : {
+                "type" : "boolean",
+                "required" : true
+              },
+              "roles" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "object",
+                  "properties" : {
+                    "_id" : {
+                      "type" : "objectId"
+                    },
+                    "roleName" : {
+                      "type" : "string"
+                    },
+                    "permissions" : {
+                      "type" : "array",
+                      "items" : {
+                        "type" : "string"
+                      }
+                    },
+                    "defaultRole" : {
+                      "type" : "boolean",
+                      "required" : true
+                    }
+                  }
+                }
+              },
+              "settings" : {
+                "type" : "object"
+              },
+              "lastActive" : {
+                "type" : "timestamp-millis"
+              },
+              "brands" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "objectId"
+                }
+              },
+              "importerUnique" : {
+                "type" : "string"
+              }
+            }
+          }
+        },
+        "members" : {
+          "type" : "array",
+          "items" : {
+            "type" : "object",
+            "properties" : {
+              "_id" : {
+                "type" : "objectId"
+              },
+              "email" : {
+                "type" : "string"
+              },
+              "fullName" : {
+                "type" : "string"
+              },
+              "primary" : {
+                "type" : "boolean",
+                "required" : true
+              },
+              "roles" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "object",
+                  "properties" : {
+                    "_id" : {
+                      "type" : "objectId"
+                    },
+                    "roleName" : {
+                      "type" : "string"
+                    },
+                    "permissions" : {
+                      "type" : "array",
+                      "items" : {
+                        "type" : "string"
+                      }
+                    },
+                    "defaultRole" : {
+                      "type" : "boolean",
+                      "required" : true
+                    }
+                  }
+                }
+              },
+              "settings" : {
+                "type" : "object"
+              },
+              "lastActive" : {
+                "type" : "timestamp-millis"
+              },
+              "brands" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "objectId"
+                }
+              },
+              "importerUnique" : {
+                "type" : "string"
+              }
+            }
+          }
+        },
+        "lastEdited" : {
+          "type" : "timestamp-millis"
+        }
+      }
+    },
+    "previousVisitor" : {
+      "type" : "objectId"
+    },
+    "state" : {
+      "type" : "string",
+      "enum" : [ "OPEN", "WAITING", "CLOSED", "COMPLETE" ]
+    },
+    "type" : {
+      "type" : "string"
+    },
+    "channel" : {
+      "type" : "string"
+    },
+    "title" : {
+      "type" : "string"
+    },
+    "description" : {
+      "type" : "string"
+    },
+    "source" : {
+      "type" : "string"
+    },
+    "subSource" : {
+      "type" : "string"
+    },
+    "created" : {
+      "type" : "timestamp-millis"
+    },
+    "modified" : {
+      "type" : "timestamp-millis"
+    },
+    "due" : {
+      "type" : "timestamp-millis"
+    },
+    "closed" : {
+      "type" : "timestamp-millis"
+    },
+    "notes" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "created" : {
+            "type" : "timestamp-millis"
+          },
+          "expires" : {
+            "type" : "timestamp-millis"
+          },
+          "author" : {
+            "type" : "objectId"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "content" : {
+            "type" : "string"
+          },
+          "important" : {
+            "type" : "boolean",
+            "required" : true
+          },
+          "id" : {
+            "type" : "string"
+          }
+        }
+      }
+    },
+    "brandIds" : {
+      "type" : "array",
+      "items" : {
+        "type" : "objectId"
+      }
+    },
+    "brandRestrictionId" : {
+      "type" : "array",
+      "items" : {
+        "type" : "objectId"
+      }
+    },
+    "resolutionCode" : {
+      "type" : "string"
+    },
+    "target" : {
+      "type" : "string"
+    },
+    "complaint" : see Complaint schema
+    "enquiry" : see Enquiry schema
+  }
 }
-[/block]
+```

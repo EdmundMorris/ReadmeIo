@@ -10,9 +10,4 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "danger",
-  "title": "In Progress"
-}
-[/block]
+> ❗️ In Progress

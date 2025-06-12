@@ -10,21 +10,450 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please find below the schema definition for the nested objects which make up part of this object:\n- [Client Schema](client-schema-1)",
-  "title": "Nested schema"
-}
-[/block]
+> 📘 Nested schema
+>
+> Please find below the schema definition for the nested objects which make up part of this object:
+>
+> * [Client Schema](client-schema-1)
 
-[block:code]
+```json
 {
-  "codes": [
-    {
-      "code": "{\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"id\" : {\n      \"type\" : \"objectId\"\n    },\n    \"association\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"owner\" : {\n          \"type\" : \"string\"\n        },\n        \"ownerId\" : {\n          \"type\" : \"objectId\"\n        },\n        \"organisation\" : {\n          \"type\" : \"string\"\n        },\n        \"organisationId\" : {\n          \"type\" : \"objectId\"\n        }\n      }\n    },\n    \"reference\" : {\n      \"type\" : \"string\"\n    },\n    \"identifiers\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"type\" : {\n            \"type\" : \"string\"\n          },\n          \"value\" : {\n            \"type\" : \"string\"\n          }\n        }\n      }\n    },\n    \"childQuoteReferences\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"string\"\n      }\n    },\n    \"abta\" : {\n      \"type\" : \"string\"\n    },\n    \"enquiryId\" : {\n      \"type\" : \"objectId\"\n    },\n    \"address\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"address1\" : {\n          \"type\" : \"string\"\n        },\n        \"address2\" : {\n          \"type\" : \"string\"\n        },\n        \"address3\" : {\n          \"type\" : \"string\"\n        },\n        \"city\" : {\n          \"type\" : \"string\"\n        },\n        \"countyProvince\" : {\n          \"type\" : \"string\"\n        },\n        \"zipOrPostcode\" : {\n          \"type\" : \"string\"\n        },\n        \"country\" : {\n          \"type\" : \"string\"\n        },\n        \"point\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"latitude\" : {\n              \"type\" : \"number\"\n            },\n            \"longitude\" : {\n              \"type\" : \"number\"\n            }\n          }\n        }\n      }\n    },\n    \"created\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"imported\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"author\" : {\n      \"type\" : \"objectId\"\n    },\n    \"modified\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"outbound\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"inbound\" : {\n      \"type\" : \"timestamp-millis\"\n    },\n    \"visitor\" : see Client schema\n    \"previousVisitor\" : {\n      \"type\" : \"objectId\"\n    },\n    \"passengers\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"id\" : {\n            \"type\" : \"string\"\n          },\n          \"title\" : {\n            \"type\" : \"string\"\n          },\n          \"firstName\" : {\n            \"type\" : \"string\"\n          },\n          \"lastName\" : {\n            \"type\" : \"string\"\n          },\n          \"dateOfBirth\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"type\" : {\n            \"type\" : \"string\",\n            \"enum\" : [ \"ADULT\", \"CHILD\", \"INFANT\" ]\n          },\n          \"lead\" : {\n            \"type\" : \"boolean\",\n            \"required\" : true\n          }\n        }\n      }\n    },\n    \"currency\" : {\n      \"type\" : \"string\"\n    },\n    \"price\" : {\n      \"type\" : \"number\"\n    },\n    \"duration\" : {\n      \"type\" : \"integer\"\n    },\n    \"productCode\" : {\n      \"type\" : \"string\"\n    },\n    \"productName\" : {\n      \"type\" : \"string\"\n    },\n    \"passengerSummary\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"total\" : {\n          \"type\" : \"integer\"\n        },\n        \"adults\" : {\n          \"type\" : \"integer\"\n        },\n        \"children\" : {\n          \"type\" : \"integer\"\n        },\n        \"infants\" : {\n          \"type\" : \"integer\"\n        }\n      }\n    },\n    \"accommodation\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"passengers\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          },\n          \"startDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"endDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"name\" : {\n            \"type\" : \"string\"\n          },\n          \"resort\" : {\n            \"type\" : \"string\"\n          },\n          \"boardBasis\" : {\n            \"type\" : \"string\"\n          },\n          \"rateCode\" : {\n            \"type\" : \"string\"\n          },\n          \"marketCode\" : {\n            \"type\" : \"string\"\n          },\n          \"guaranteeCode\" : {\n            \"type\" : \"string\"\n          },\n          \"type\" : {\n            \"type\" : \"string\"\n          },\n          \"room\" : {\n            \"type\" : \"string\"\n          },\n          \"address\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"address1\" : {\n                \"type\" : \"string\"\n              },\n              \"address2\" : {\n                \"type\" : \"string\"\n              },\n              \"address3\" : {\n                \"type\" : \"string\"\n              },\n              \"city\" : {\n                \"type\" : \"string\"\n              },\n              \"countyProvince\" : {\n                \"type\" : \"string\"\n              },\n              \"zipOrPostcode\" : {\n                \"type\" : \"string\"\n              },\n              \"country\" : {\n                \"type\" : \"string\"\n              },\n              \"point\" : {\n                \"type\" : \"object\",\n                \"properties\" : {\n                  \"latitude\" : {\n                    \"type\" : \"number\"\n                  },\n                  \"longitude\" : {\n                    \"type\" : \"number\"\n                  }\n                }\n              }\n            }\n          },\n          \"supplier\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"code\" : {\n                \"type\" : \"string\"\n              },\n              \"name\" : {\n                \"type\" : \"string\"\n              }\n            }\n          },\n          \"supplements\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          },\n          \"rateCodeFlags\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          }\n        }\n      }\n    },\n    \"flights\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"passengers\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          },\n          \"startDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"endDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"sequenceNumber\" : {\n            \"type\" : \"integer\"\n          },\n          \"direction\" : {\n            \"type\" : \"string\",\n            \"enum\" : [ \"OUTBOUND\", \"INBOUND\" ]\n          },\n          \"reference\" : {\n            \"type\" : \"string\"\n          },\n          \"airline\" : {\n            \"type\" : \"string\"\n          },\n          \"departureAirport\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"code\" : {\n                \"type\" : \"string\"\n              },\n              \"name\" : {\n                \"type\" : \"string\"\n              }\n            }\n          },\n          \"arrivalAirport\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"code\" : {\n                \"type\" : \"string\"\n              },\n              \"name\" : {\n                \"type\" : \"string\"\n              }\n            }\n          }\n        }\n      }\n    },\n    \"transfers\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"passengers\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          },\n          \"startDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"endDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"vehicle\" : {\n            \"type\" : \"string\"\n          },\n          \"supplier\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"code\" : {\n                \"type\" : \"string\"\n              },\n              \"name\" : {\n                \"type\" : \"string\"\n              }\n            }\n          }\n        }\n      }\n    },\n    \"extras\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"passengers\" : {\n            \"type\" : \"array\",\n            \"items\" : {\n              \"type\" : \"string\"\n            }\n          },\n          \"startDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"endDate\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"name\" : {\n            \"type\" : \"string\"\n          },\n          \"supplier\" : {\n            \"type\" : \"object\",\n            \"properties\" : {\n              \"code\" : {\n                \"type\" : \"string\"\n              },\n              \"name\" : {\n                \"type\" : \"string\"\n              }\n            }\n          }\n        }\n      }\n    },\n    \"notes\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"created\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"expires\" : {\n            \"type\" : \"timestamp-millis\"\n          },\n          \"author\" : {\n            \"type\" : \"objectId\"\n          },\n          \"title\" : {\n            \"type\" : \"string\"\n          },\n          \"content\" : {\n            \"type\" : \"string\"\n          },\n          \"important\" : {\n            \"type\" : \"boolean\",\n            \"required\" : true\n          },\n          \"id\" : {\n            \"type\" : \"string\"\n          }\n        }\n      }\n    },\n    \"importerUnique\" : {\n      \"type\" : \"string\"\n    },\n    \"customFields\" : {\n      \"type\" : \"object\"\n    }\n  }\n}\n",
-      "language": "json"
+  "type" : "object",
+  "properties" : {
+    "id" : {
+      "type" : "objectId"
+    },
+    "association" : {
+      "type" : "object",
+      "properties" : {
+        "owner" : {
+          "type" : "string"
+        },
+        "ownerId" : {
+          "type" : "objectId"
+        },
+        "organisation" : {
+          "type" : "string"
+        },
+        "organisationId" : {
+          "type" : "objectId"
+        }
+      }
+    },
+    "reference" : {
+      "type" : "string"
+    },
+    "identifiers" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "type" : {
+            "type" : "string"
+          },
+          "value" : {
+            "type" : "string"
+          }
+        }
+      }
+    },
+    "childQuoteReferences" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    },
+    "abta" : {
+      "type" : "string"
+    },
+    "enquiryId" : {
+      "type" : "objectId"
+    },
+    "address" : {
+      "type" : "object",
+      "properties" : {
+        "address1" : {
+          "type" : "string"
+        },
+        "address2" : {
+          "type" : "string"
+        },
+        "address3" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "countyProvince" : {
+          "type" : "string"
+        },
+        "zipOrPostcode" : {
+          "type" : "string"
+        },
+        "country" : {
+          "type" : "string"
+        },
+        "point" : {
+          "type" : "object",
+          "properties" : {
+            "latitude" : {
+              "type" : "number"
+            },
+            "longitude" : {
+              "type" : "number"
+            }
+          }
+        }
+      }
+    },
+    "created" : {
+      "type" : "timestamp-millis"
+    },
+    "imported" : {
+      "type" : "timestamp-millis"
+    },
+    "author" : {
+      "type" : "objectId"
+    },
+    "modified" : {
+      "type" : "timestamp-millis"
+    },
+    "outbound" : {
+      "type" : "timestamp-millis"
+    },
+    "inbound" : {
+      "type" : "timestamp-millis"
+    },
+    "visitor" : see Client schema
+    "previousVisitor" : {
+      "type" : "objectId"
+    },
+    "passengers" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "firstName" : {
+            "type" : "string"
+          },
+          "lastName" : {
+            "type" : "string"
+          },
+          "dateOfBirth" : {
+            "type" : "timestamp-millis"
+          },
+          "type" : {
+            "type" : "string",
+            "enum" : [ "ADULT", "CHILD", "INFANT" ]
+          },
+          "lead" : {
+            "type" : "boolean",
+            "required" : true
+          }
+        }
+      }
+    },
+    "currency" : {
+      "type" : "string"
+    },
+    "price" : {
+      "type" : "number"
+    },
+    "duration" : {
+      "type" : "integer"
+    },
+    "productCode" : {
+      "type" : "string"
+    },
+    "productName" : {
+      "type" : "string"
+    },
+    "passengerSummary" : {
+      "type" : "object",
+      "properties" : {
+        "total" : {
+          "type" : "integer"
+        },
+        "adults" : {
+          "type" : "integer"
+        },
+        "children" : {
+          "type" : "integer"
+        },
+        "infants" : {
+          "type" : "integer"
+        }
+      }
+    },
+    "accommodation" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "passengers" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "startDate" : {
+            "type" : "timestamp-millis"
+          },
+          "endDate" : {
+            "type" : "timestamp-millis"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "resort" : {
+            "type" : "string"
+          },
+          "boardBasis" : {
+            "type" : "string"
+          },
+          "rateCode" : {
+            "type" : "string"
+          },
+          "marketCode" : {
+            "type" : "string"
+          },
+          "guaranteeCode" : {
+            "type" : "string"
+          },
+          "type" : {
+            "type" : "string"
+          },
+          "room" : {
+            "type" : "string"
+          },
+          "address" : {
+            "type" : "object",
+            "properties" : {
+              "address1" : {
+                "type" : "string"
+              },
+              "address2" : {
+                "type" : "string"
+              },
+              "address3" : {
+                "type" : "string"
+              },
+              "city" : {
+                "type" : "string"
+              },
+              "countyProvince" : {
+                "type" : "string"
+              },
+              "zipOrPostcode" : {
+                "type" : "string"
+              },
+              "country" : {
+                "type" : "string"
+              },
+              "point" : {
+                "type" : "object",
+                "properties" : {
+                  "latitude" : {
+                    "type" : "number"
+                  },
+                  "longitude" : {
+                    "type" : "number"
+                  }
+                }
+              }
+            }
+          },
+          "supplier" : {
+            "type" : "object",
+            "properties" : {
+              "code" : {
+                "type" : "string"
+              },
+              "name" : {
+                "type" : "string"
+              }
+            }
+          },
+          "supplements" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "rateCodeFlags" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        }
+      }
+    },
+    "flights" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "passengers" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "startDate" : {
+            "type" : "timestamp-millis"
+          },
+          "endDate" : {
+            "type" : "timestamp-millis"
+          },
+          "sequenceNumber" : {
+            "type" : "integer"
+          },
+          "direction" : {
+            "type" : "string",
+            "enum" : [ "OUTBOUND", "INBOUND" ]
+          },
+          "reference" : {
+            "type" : "string"
+          },
+          "airline" : {
+            "type" : "string"
+          },
+          "departureAirport" : {
+            "type" : "object",
+            "properties" : {
+              "code" : {
+                "type" : "string"
+              },
+              "name" : {
+                "type" : "string"
+              }
+            }
+          },
+          "arrivalAirport" : {
+            "type" : "object",
+            "properties" : {
+              "code" : {
+                "type" : "string"
+              },
+              "name" : {
+                "type" : "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "transfers" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "passengers" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "startDate" : {
+            "type" : "timestamp-millis"
+          },
+          "endDate" : {
+            "type" : "timestamp-millis"
+          },
+          "vehicle" : {
+            "type" : "string"
+          },
+          "supplier" : {
+            "type" : "object",
+            "properties" : {
+              "code" : {
+                "type" : "string"
+              },
+              "name" : {
+                "type" : "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "extras" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "passengers" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "startDate" : {
+            "type" : "timestamp-millis"
+          },
+          "endDate" : {
+            "type" : "timestamp-millis"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "supplier" : {
+            "type" : "object",
+            "properties" : {
+              "code" : {
+                "type" : "string"
+              },
+              "name" : {
+                "type" : "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "created" : {
+            "type" : "timestamp-millis"
+          },
+          "expires" : {
+            "type" : "timestamp-millis"
+          },
+          "author" : {
+            "type" : "objectId"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "content" : {
+            "type" : "string"
+          },
+          "important" : {
+            "type" : "boolean",
+            "required" : true
+          },
+          "id" : {
+            "type" : "string"
+          }
+        }
+      }
+    },
+    "importerUnique" : {
+      "type" : "string"
+    },
+    "customFields" : {
+      "type" : "object"
     }
-  ]
+  }
 }
-[/block]
+```

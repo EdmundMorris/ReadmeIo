@@ -10,61 +10,53 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "Templates Setup"
-}
-[/block]
+## Templates Setup
+
 To set up templates, Holistic requires access to the Github repository where the templates are located. This is usually setup by Eysys using the following options:
-  * Username - github username
-  * Password - github password
-  * Repository name - name of the repo where the templates are held
-  * Repository owner - name of the owner/organisation
-  * Branch - branch Holistic will access
-  * File path - file path to where templates are located
-  * Committer name - github username or your name
-  * Committer email - github email
+
+* Username - github username
+* Password - github password
+* Repository name - name of the repo where the templates are held
+* Repository owner - name of the owner/organisation
+* Branch - branch Holistic will access
+* File path - file path to where templates are located
+* Committer name - github username or your name
+* Committer email - github email
 
 If a website is not set up for template editing, it will appear greyed out in the template config list.
-[block:api-header]
-{
-  "title": "Add/Upload Templates"
-}
-[/block]
+
+## Add/Upload Templates
+
 To add a template select the config setup for the site. Click add new template and there are 2 options:
-  * Template editor - ability to write a handlebars (hbs) or jade template directly in Holistic.
-  * Name - name of the template used in Sites
-  * Editor - area to edit the code
-  * Message - commit message to accompany the template
-  * Upload template - upload a handlebars (hbs) or jade template directly
+
+* Template editor - ability to write a handlebars (hbs) or jade template directly in Holistic.
+* Name - name of the template used in Sites
+* Editor - area to edit the code
+* Message - commit message to accompany the template
+* Upload template - upload a handlebars (hbs) or jade template directly
 
 *Warning - You can edit existing templates but this should be done with caution. Removal of code can result in breakages in the site and loss of content if not done correctly.*
 
-[block:api-header]
-{
-  "title": "Versioning Templates"
-}
-[/block]
+## Versioning Templates
+
 You can view a templates version history by clicking on the template and selection “View version history”.
 
 This shows a complete history of the template including changes made by Eysys and anyone else.
 
 You can view revisions of templates, changes to them (and who made the changes) and download older versions.
 
-[block:api-header]
-{
-  "title": "Editing Templates on the Server"
-}
-[/block]
+## Editing Templates on the Server
+
 To apply a template to a page that has been created in the CMS, it needs to be uploaded to the server, so Holistic can locate it. Templates are uploaded in the ‘private’ folder within the assets folder. The general file structure is: 
-  * Website Name (assets folder when creating a website)
-  * Private
-      * Partials
-          * layout.jade
-      * templates
-          * template_1.jade
-          * template_2.jade
-          * Template_3.jade
+
+* Website Name (assets folder when creating a website)
+* Private
+  * Partials
+    * layout.jade
+  * templates
+    * template\_1.jade
+    * template\_2.jade
+    * Template\_3.jade
 
 Templates can also be added using the template module.
 

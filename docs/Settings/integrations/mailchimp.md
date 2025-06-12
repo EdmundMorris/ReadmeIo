@@ -10,24 +10,18 @@ metadata:
 next:
   description: ''
 ---
-[block:api-header]
-{
-  "title": "**Account Setup**"
-}
-[/block]
+## **Account Setup**
+
 There are 4 fields required to link your Mailchimp account to CRM
-  * Name - an internal name for the setup (in case multiple accounts are required)
-  * Sending Domains e.g. "inspiretec.com" (Separated by commas) 
-  * MailChimp Audience Name (must match exactly) 
-  * Password - should be API Key (you will get this in you MailChimp account in Profile > Extras > API Keys) 
-  * Unsubscriber Sync - Enable unsubscriber sync (see unsubscribe section below)
 
+* Name - an internal name for the setup (in case multiple accounts are required)
+* Sending Domains e.g. "inspiretec.com" (Separated by commas) 
+* MailChimp Audience Name (must match exactly) 
+* Password - should be API Key (you will get this in you MailChimp account in Profile > Extras > API Keys) 
+* Unsubscriber Sync - Enable unsubscriber sync (see unsubscribe section below)
 
-[block:api-header]
-{
-  "title": "**Setup**"
-}
-[/block]
+## **Setup**
+
 You will need to set up MailChimp in Settings > Email Settings
 
 * Once this is completed you can create an email or emails for MailChimp Campaigns by going to Marketing > Email Builder

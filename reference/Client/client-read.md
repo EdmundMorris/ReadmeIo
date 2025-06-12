@@ -15,10 +15,6 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "info",
-  "body": "Please note that if there are multiple matching clients then only the first match will be returned using this endpoint, however you may choose to use the search endpoint which will return all matching clients. If searching via the _id field then there will only ever be one matching client.",
-  "title": "Single client only"
-}
-[/block]
+> 📘 Single client only
+>
+> Please note that if there are multiple matching clients then only the first match will be returned using this endpoint, however you may choose to use the search endpoint which will return all matching clients. If searching via the \_id field then there will only ever be one matching client.

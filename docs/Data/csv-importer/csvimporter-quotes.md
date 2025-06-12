@@ -10,435 +10,2078 @@ metadata:
 next:
   description: ''
 ---
-[block:callout]
-{
-  "type": "warning",
-  "body": "Please read CSV Importer parent page for important information"
-}
-[/block]
+> 🚧 Please read CSV Importer parent page for important information
+
 ## Quotes
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Unique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "1-0": "Reference",
-    "1-2": "The reference of the quote (Used by CRM)",
-    "0-2": "A unique way of identifying the quote (Will not be used by CRM)",
-    "2-0": "ABTA",
-    "3-0": "Address1",
-    "4-0": "Address2",
-    "5-0": "Address3",
-    "6-0": "City",
-    "7-0": "CountyProvince",
-    "8-0": "ZipOrPostcode",
-    "8-1": "Text",
-    "9-0": "Country",
-    "9-1": "Text",
-    "10-1": "Number | Text",
-    "10-2": "The user's LongID or friendly ID",
-    "10-0": "CreatedBy",
-    "11-0": "Created",
-    "11-1": "DateTime",
-    "11-2": "The created dateTime, in ISO 8601 format\n(With optional UTC offset)\n2017-09-29T10:32:26+00:00\n2017-09-29T10:32:26Z",
-    "12-0": "VisitorUnique",
-    "12-1": "Text",
-    "12-2": "The visitor's unique id used in Clients.csv",
-    "13-1": "Text",
-    "13-0": "Currency",
-    "14-0": "Price",
-    "15-0": "Duration",
-    "16-0": "ProductCode",
-    "17-0": "ProductName",
-    "18-0": "PassTotal",
-    "19-0": "PassAdults",
-    "20-0": "PassChildren",
-    "21-0": "PassInfants",
-    "21-1": "Number",
-    "20-1": "Number",
-    "19-1": "Number",
-    "18-1": "Number",
-    "15-1": "Number",
-    "14-1": "Number",
-    "16-1": "Text",
-    "17-1": "Text",
-    "18-2": "Passenger",
-    "19-2": "Passenger",
-    "20-2": "Passenger",
-    "21-2": "Passenger",
-    "22-0": "depDate",
-    "22-1": "Text",
-    "22-2": "Departure date"
-  },
-  "cols": 3,
-  "rows": 23
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th style={{ textAlign: "left" }}>
+        Header
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Type
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Unique
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        A unique way of identifying the quote (Will not be used by CRM)
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Reference
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The reference of the quote (Used by CRM)
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        ABTA
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address1
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address2
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Address3
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        City
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        CountyProvince
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        ZipOrPostcode
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Country
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        CreatedBy
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number | Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The user's LongID or friendly ID
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Created
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        DateTime
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The created dateTime, in ISO 8601 format\
+        (With optional UTC offset)\
+        2017-09-29T10:32:26+00:00\
+        2017-09-29T10:32:26Z
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        VisitorUnique
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The visitor's unique id used in Clients.csv
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Currency
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Price
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        Duration
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        ProductCode
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        ProductName
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        PassTotal
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        PassAdults
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        PassChildren
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        PassInfants
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Number
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Passenger
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        depDate
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Text
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Departure date
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteAccommodation (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "10-1": "Text",
-    "11-1": "Text",
-    "12-1": "Text",
-    "13-1": "Text",
-    "15-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this accommodation is for",
-    "15-2": "A list of strings, separated by spaces?",
-    "1-0": "Name",
-    "2-0": "Resort",
-    "3-0": "Type",
-    "4-0": "Room",
-    "5-0": "Address1",
-    "6-0": "Address2",
-    "7-0": "Address3",
-    "8-0": "City",
-    "9-0": "CountyProvince",
-    "10-0": "ZipOrPostCode",
-    "11-0": "Country",
-    "12-0": "SupplierCode",
-    "13-0": "SupplierName",
-    "15-0": "Supplements",
-    "14-0": "SupplierReference",
-    "14-1": "Text",
-    "16-0": "Start Date",
-    "17-0": "End Date",
-    "18-0": "ID",
-    "19-0": "Price",
-    "20-0": "Cost",
-    "21-0": "Margin",
-    "22-0": "Board Basis",
-    "16-1": "Date",
-    "17-1": "Date",
-    "18-1": "Text",
-    "19-1": "Number",
-    "20-1": "Number",
-    "21-1": "Number",
-    "22-1": "Text"
-  },
-  "cols": 3,
-  "rows": 23
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this accommodation is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Resort
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Room
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address1
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address2
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Address3
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        City
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        CountyProvince
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ZipOrPostCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Country
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierReference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplements
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        A list of strings, separated by spaces?
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Start Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        End Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Board Basis
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteFlights (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this flight is for",
-    "1-2": "INBOUND | OUTBOUND",
-    "0-0": "QuoteUnique",
-    "1-0": "Direction",
-    "2-0": "Reference",
-    "3-0": "Airline",
-    "4-0": "DepartureAirportCode",
-    "5-0": "DepartureAirportName",
-    "6-0": "ArrivalAirportCode",
-    "7-0": "ArrivalAirportName",
-    "8-0": "TicketNumber",
-    "8-1": "Text",
-    "9-0": "Start Date",
-    "10-0": "End Date",
-    "11-0": "ID",
-    "12-0": "Price",
-    "13-0": "Cost",
-    "14-0": "Margin",
-    "15-0": "Supplier Name",
-    "16-0": "Supplier Code",
-    "17-0": "Supplier Reference",
-    "9-1": "Date",
-    "10-1": "Date",
-    "11-1": "Text",
-    "12-1": "Number",
-    "13-1": "Number",
-    "14-1": "Number",
-    "15-1": "Text",
-    "16-1": "Text",
-    "17-1": "Text"
-  },
-  "cols": 3,
-  "rows": 18
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this flight is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Direction
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        INBOUND | OUTBOUND
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Airline
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DepartureAirportCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DepartureAirportName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ArrivalAirportCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ArrivalAirportName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        TicketNumber
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Start Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        End Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplier Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplier Code
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplier Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteTransfers (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this transfer is for",
-    "1-0": "Name",
-    "2-0": "SupplierCode",
-    "3-0": "SupplierName",
-    "4-0": "Start Date",
-    "9-0": "Margin",
-    "8-0": "Cost",
-    "7-0": "Price",
-    "6-0": "ID",
-    "5-0": "End Date",
-    "4-1": "Date",
-    "5-1": "Date",
-    "6-1": "Text",
-    "7-1": "Number",
-    "8-1": "Number",
-    "9-1": "Number"
-  },
-  "cols": 3,
-  "rows": 10
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this transfer is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Start Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        End Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteExtras (Optional)
-[block:parameters]
-{
-  "data": {
-    "0-0": "QuoteUnique",
-    "1-0": "Vehicle",
-    "2-0": "SupplierCode",
-    "3-0": "SupplierName",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this extra is for",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "4-0": "Start Date",
-    "9-0": "Margin",
-    "8-0": "Cost",
-    "7-0": "Price",
-    "6-0": "ID",
-    "5-0": "End Date",
-    "4-1": "Date",
-    "5-1": "Date",
-    "6-1": "Text",
-    "7-1": "Number",
-    "8-1": "Number",
-    "9-1": "Number"
-  },
-  "cols": 3,
-  "rows": 10
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this extra is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Vehicle
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Start Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        End Date
+      </td>
+
+      <td>
+        Date
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Number
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteTours (Optional)
-[block:parameters]
-{
-  "data": {
-    "0-0": "QuoteUnique",
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "1-0": "Name",
-    "1-1": "Text",
-    "1-2": "Name of the tour/package",
-    "2-0": "SupplierReferenceNumber",
-    "2-1": "Text",
-    "3-0": "TourType",
-    "4-0": "Duration",
-    "3-1": "Text",
-    "4-1": "Text",
-    "5-0": "StartDate",
-    "6-0": "EndDate",
-    "5-1": "DateTime",
-    "6-1": "DateTime",
-    "5-2": "DD/MM/YYYY",
-    "6-2": "DD/MM/YYYY",
-    "7-0": "Price",
-    "8-0": "Cost",
-    "9-0": "Margin",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "7-2": "Without currency, e.g. 999.99",
-    "8-2": "Without currency, e.g. 999.99",
-    "9-2": "Without currency, e.g. 999.99",
-    "2-2": "External supplier reference"
-  },
-  "cols": 3,
-  "rows": 10
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Name of the tour/package
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierReferenceNumber
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        External supplier reference
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        TourType
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Duration
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        StartDate
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        EndDate
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteCarHire (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "2-0": "DropOff",
-    "1-0": "PickUp",
-    "3-0": "Comment",
-    "4-0": "OperatorCode",
-    "5-0": "OperatorName",
-    "6-0": "VehicleDescription",
-    "7-0": "SupplierCode",
-    "8-0": "SupplierName",
-    "9-0": "StartDate",
-    "10-0": "EndDate",
-    "11-0": "Price",
-    "12-0": "Cost",
-    "13-0": "Margin",
-    "14-2": "External supplier reference",
-    "14-0": "SupplierReference",
-    "13-2": "Without currency, e.g. 999.99",
-    "12-2": "Without currency, e.g. 999.99",
-    "11-2": "Without currency, e.g. 999.99",
-    "10-2": "DD/MM/YYYY",
-    "9-2": "DD/MM/YYYY",
-    "11-1": "Text",
-    "12-1": "Text",
-    "9-1": "DateTime",
-    "10-1": "DateTime",
-    "14-1": "Text",
-    "13-1": "Text",
-    "8-1": "Text",
-    "7-1": "Text",
-    "6-1": "Text",
-    "5-1": "Text",
-    "4-1": "Text",
-    "3-1": "Text",
-    "2-1": "Text",
-    "1-1": "Text"
-  },
-  "cols": 3,
-  "rows": 15
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        PickUp
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DropOff
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Comment
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        OperatorCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        OperatorName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        VehicleDescription
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierCode
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        StartDate
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        EndDate
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        SupplierReference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        External supplier reference
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteCoaches (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "Quote Unique",
-    "1-0": "Name",
-    "2-0": "Code",
-    "3-0": "Start Date",
-    "4-0": "End Date",
-    "5-0": "ID",
-    "6-0": "Price",
-    "7-0": "Cost",
-    "8-0": "Margin",
-    "9-0": "Supplier Code",
-    "10-0": "Supplier Reference",
-    "0-1": "Text",
-    "1-1": "Text",
-    "2-1": "Text",
-    "3-1": "DateTime",
-    "4-1": "DateTime",
-    "5-1": "Text",
-    "6-1": "Text",
-    "7-1": "Text",
-    "8-1": "Text",
-    "9-1": "Text",
-    "10-1": "Text",
-    "8-2": "Without currency, e.g. 999.99",
-    "7-2": "Without currency, e.g. 999.99",
-    "6-2": "Without currency, e.g. 999.99",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "3-2": "DD/MM/YYYY",
-    "4-2": "DD/MM/YYYY"
-  },
-  "cols": 3,
-  "rows": 11
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Quote Unique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Code
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Start Date
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        End Date
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        DD/MM/YYYY
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        ID
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Price
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Cost
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Margin
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        Without currency, e.g. 999.99
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplier Code
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Supplier Reference
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuoteNotes (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "1-0": "Content",
-    "1-1": "Text",
-    "2-1": "DateTime",
-    "2-0": "Created",
-    "3-0": "Title",
-    "4-0": "Author",
-    "3-1": "Text",
-    "4-1": "Text"
-  },
-  "cols": 3,
-  "rows": 5
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Content
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Created
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Title
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Author
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
 ## QuotePassengers (Optional)
-[block:parameters]
-{
-  "data": {
-    "h-0": "Header",
-    "h-1": "Type",
-    "h-2": "Description",
-    "0-0": "QuoteUnique",
-    "0-1": "Text",
-    "0-2": "The Unique of 'Quotes.csv' that this note is for",
-    "1-0": "Title",
-    "1-1": "Text",
-    "2-0": "FirstName",
-    "2-1": "Text",
-    "3-0": "LastName",
-    "3-1": "Text",
-    "4-0": "DateOfBirth",
-    "5-0": "Type",
-    "6-0": "Lead",
-    "6-1": "Boolean",
-    "5-1": "Text",
-    "4-2": "The created dateTime, in ISO 8601 format\n(With optional UTC offset)\n2017-09-29T10:32:26+00:00\n2017-09-29T10:32:26Z",
-    "4-1": "DateTime",
-    "5-2": "ADULT | CHILD | INFANT",
-    "6-2": "Y/N | true/false | 1/0"
-  },
-  "cols": 3,
-  "rows": 7
-}
-[/block]
+
+<Table align={["left","left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        QuoteUnique
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        The Unique of 'Quotes.csv' that this note is for
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Title
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        FirstName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        LastName
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        DateOfBirth
+      </td>
+
+      <td>
+        DateTime
+      </td>
+
+      <td>
+        The created dateTime, in ISO 8601 format\
+        (With optional UTC offset)\
+        2017-09-29T10:32:26+00:00\
+        2017-09-29T10:32:26Z
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Type
+      </td>
+
+      <td>
+        Text
+      </td>
+
+      <td>
+        ADULT | CHILD | INFANT
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Lead
+      </td>
+
+      <td>
+        Boolean
+      </td>
+
+      <td>
+        Y/N | true/false | 1/0
+      </td>
+    </tr>
+  </tbody>
+</Table>

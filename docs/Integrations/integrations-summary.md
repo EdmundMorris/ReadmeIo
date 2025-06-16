@@ -31,7 +31,7 @@ We have integrations to various external systems listed by category below
 
 Record inbound and outbound email events against a client profile (date, time, sender, recipient, subject line)
 
-<hr>
+<hr/>
 
 ## CRM - Telephony
 
@@ -59,7 +59,7 @@ Ability to activate screenpop widget when a call is made, record inbound and out
 
 Using Avaya's screenpop solution, when a call comes in or goes out you can jump to the client record. We will also record inbound and outbound call events against a client profile.
 
-<hr>
+<hr/>
 
 ## CRM - Reservations
 
@@ -93,7 +93,7 @@ Ability to retrieve client and booking data for spas, clubs, resorts, hotels and
 
 Ability to retrieve client and booking data via flat file imports
 
-<hr>
+<hr/>
 
 ## CRM - Postcode
 
@@ -103,7 +103,7 @@ Ability to retrieve client and booking data via flat file imports
 
 Address lookup on client profile
 
-<hr>
+<hr/>
 
 ## CRM - ANPR
 
@@ -119,7 +119,7 @@ Address lookup on client profile
 
 A Holistic endpoint ANPR systems can access to validate a clients license plate, and that they have a valid booking for the dates they access the "gate"
 
-<hr>
+<hr/>
 
 ## Marketing - Email
 

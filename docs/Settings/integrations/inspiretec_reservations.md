@@ -11,45 +11,36 @@ next:
   description: ''
 ---
 Inspiretec CRM and Inspiretec Reservations are integrated in a near real-time fashion.
-[block:api-header]
-{
-  "title": "Inspiretec Reservations -> Inspiretec CRM"
-}
-[/block]
+# Inspiretec Reservations -> Inspiretec CRM
+
 When each of the following happens, the ID of that item is added to a queue in Inspiretec CRM, then Inspiretec CRM will pull this detail through the Inspiretec Reservations API.
   * Client is create/updated
   * Quote is created/updated
   * Booking is created/updated
 
-[block:api-header]
-{
-  "title": "Inspiretec CRM -> Inspiretec Reservations"
-}
-[/block]
+# Inspiretec CRM -> Inspiretec Reservations
+
 ### via Enquiry screen clicking New Quote
 
 When New Quote is clicked from the enquiry screen, then we use the Inspiretec Reservations API to either create clients with no Inspiretec Reservations ID in Inspiretec CRM, or update them with latest details.
 
 We can also carry over other items in the New Quote URL such as
-  * ExtAbta={{reference}} - Inspiretec Reservations ID
-  * EnquiryID={{enquiry}} - CRM Enquiry ID
-  * MembershipNumber={{friendlyId}} - passes CRM client ID to populated MembershipNumber field in Inspiretec Reservations 
-  * MasterCountry={{masterCountry}} - passes CRM enquiry Master Country to the same field on a Inspiretec Reservations Quote
-  * BookingSource={{latestSource}} - passes CRM client latest source to the source field on an Inspiretec Reservations Quote
-  * SubSource={{latestSubSource}} - passes CRM client latest sub-source to the sub-source field on a Inspiretec Reservations Quote
-  * Prod={{productCode}} - if using a function which pre-selects Inspiretec Reservations product **not currently usable**
-  * BypassType={{bypassType}} - Y/N to bypass product screen **not currently usable**
+  * ExtAbta=`{{reference}}` - Inspiretec Reservations ID
+  * EnquiryID=`{{enquiry}}` - CRM Enquiry ID
+  * MembershipNumber=`{{friendlyId}}` - passes CRM client ID to populated MembershipNumber field in Inspiretec Reservations 
+  * MasterCountry=`{{masterCountry}}` - passes CRM enquiry Master Country to the same field on a Inspiretec Reservations Quote
+  * BookingSource=`{{latestSource}}` - passes CRM client latest source to the source field on an Inspiretec Reservations Quote
+  * SubSource=`{{latestSubSource}}` - passes CRM client latest sub-source to the sub-source field on a Inspiretec Reservations Quote
+  * Prod=`{{productCode}}` - if using a function which pre-selects Inspiretec Reservations product **not currently usable**
+  * BypassType=`{{bypassType}}` - Y/N to bypass product screen **not currently usable**
 
 
 ### via Client create/update
 
 When save is clicked from the client screen, then we use the Inspiretec Reservations API to either create clients with no Inspiretec Reservations ID in CRM, or update them with latest details.
 
-[block:api-header]
-{
-  "title": "Data used between systems"
-}
-[/block]
+# Data used between systems
+
 ### Clients
 
 #### Client data from Inspiretec Reservations
@@ -118,43 +109,29 @@ When save is clicked from the client screen, then we use the Inspiretec Reservat
 
 ### Quotes
 
-[block:callout]
-{
-  "type": "info",
-  "body": "In progress"
-}
-[/block]
+> ### ℹ️
+>
+> In progress
 
-[block:callout]
-{
-  "type": "success",
-  "body": "When a new quote is being imported from Reservations, and the quote has an Enquiry Id reference and no client, then add the client from the Quote to the Enquiry",
-  "title": "From v7.2.1"
-}
-[/block]
+> ### ✅ From v7.2.1
+>
+> When a new quote is being imported from Reservations, and the quote has an Enquiry Id reference and no client, then add the client from the Quote to the Enquiry.
+
 ### Bookings
 
 
-[block:callout]
-{
-  "type": "info",
-  "body": "In progress"
-}
-[/block]
+> ### ℹ️
+>
+> In progress
+
 ### Suppliers
 
-[block:callout]
-{
-  "type": "info",
-  "body": "In progress"
-}
-[/block]
+> ### ℹ️
+>
+> In progress
 
-[block:api-header]
-{
-  "title": "Setup"
-}
-[/block]
+# Setup
+
 To setup the integration, Inspiretec need to enable the queue, and an Inspiretec user needs to setup
   * Reservations URL 
   * Reservations New Quote URL 
@@ -168,11 +145,8 @@ To setup the integration, Inspiretec need to enable the queue, and an Inspiretec
   * We support either net or gross margin as the profit figure, which needs to be decided before we bring in data from Inspiretec Reservations.
   * If using Source/Sub-source or Mastercountry in both CRM and Reservations, these lists should be set up consistently in both
   * Users should come over in the Reservations import, so its best to change these users to correct details, rather than creating new. You can upload these using the [CSV Importer](doc:clients-quotes-bookings-importer)
-[block:api-header]
-{
-  "title": "Mass Export of Data from CRM to Inspiretec Reservations"
-}
-[/block]
+# Mass Export of Data from CRM to Inspiretec Reservations
+
 This function allows you to mass export data from CRM to Reservations.
 
 The data exported follows the same logic as the main integration as documented in the sections above.
@@ -184,18 +158,12 @@ In this screen you can select:
   * End date 
 
 Once you sync the process will start with stats shown in the table at the bottom of the page. The table only shows the last data ran, so if you re-sync it will show only the report from that data sync.
-[block:callout]
-{
-  "type": "warning",
-  "body": "Data syncs are not reversable"
-}
-[/block]
+> ### ⚠️ Warning
+>
+> Data syncs aren't reversible.
 
-[block:api-header]
-{
-  "title": "Inspiretec Reservations Exclusions"
-}
-[/block]
+# Inspiretec Reservations Exclusions
+
 ### Deleting clients
 
 If you receive a request to delete a clients data from your systems, and use Inspiretec Reservations in conjunction with CRM, you will need to delete your client in both Inspiretec Reservations and CRM. 
@@ -221,11 +189,8 @@ CRM and Reservations are two independent databases which are synced using API.
 CRM does not support multiple Reservations databases.
 
 If the data in the Reservations database is changed significantly, for example, if a Live database is copied back to override a UAT datatase, then CRM data will be out of sync and errors will likely happen. For instance, Reservations generates booking IDs when a booking is made, but that ID may have existed before in overridden data, and CRM will keep the information from the old data.
-[block:api-header]
-{
-  "title": "Actions"
-}
-[/block]
+# Actions
+
 If enabled in [Super Admin](doc:super-admin) you can view Reservations actions in CRM. 
 
 This will use the Reservations API to consume all actions on a booking, and create a read only version of that Action in CRM. 

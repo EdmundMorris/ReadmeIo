@@ -68,7 +68,7 @@ This will be injected automatically as long as you have populated the tracking s
 
 If you open the email in Outlook and right click on an empty part of the email, then click “inspect” you will see this tracking image at the end of the message which will record when the email is opened: 
 
-<img src="http://localhost:8080/api/v1.9/email/ab8c72eb-9083-4f51-9151-7d7fde051f30/inspiretec.com/7062c841-4554-4e1a-909f-41c61760d7a0/pixel.jpeg"> 
+<img src="http://localhost:8080/api/v1.9/email/ab8c72eb-9083-4f51-9151-7d7fde051f30/inspiretec.com/7062c841-4554-4e1a-909f-41c61760d7a0/pixel.jpeg" /> 
 
 ## Click Tracking
 
@@ -84,4 +84,4 @@ Here is a full example wrapped in an HTML anchor tag:
 Click <a href=”http://CRM_URL.com/api/v1.12/email/clicked/{{uniqueId}}?sendingDomain=inspiretec.com&url=https://inspiretec.com&token=7062c841-4554-4e1a-909f-41c61760d7a0”>here</a> for more info. 
 `}</HTMLBlock>
 
-Click \<a href=”http\://localhost:8080/api/v1.12/email/clicked/\{\{uniqueId}}?sendingDomain=inspiretec.com\&url=[https://inspiretec.com\&token=7062c841-4554-4e1a-909f-41c61760d7a0”>here](https://inspiretec.com\&token=7062c841-4554-4e1a-909f-41c61760d7a0”>here)</a> for more info.
+[Click here for more info](http://localhost:8080/api/v1.12/email/clicked/{{uniqueId}}?sendingDomain=inspiretec.com&url=https://inspiretec.com&token=7062c841-4554-4e1a-909f-41c61760d7a0)

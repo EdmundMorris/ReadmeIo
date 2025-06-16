@@ -10,52 +10,31 @@ metadata:
 next:
   description: ''
 ---
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/45bfe66-Settings_-_Task_Triggers.jpg",
-        "Settings - Task Triggers.jpg",
-        3840,
-        2160,
-        "#dcbec5"
-      ],
-      "caption": ""
-    }
-  ]
-}
-[/block]
+<div style={{ textAlign: 'center' }}>
+  <img
+    src="https://files.readme.io/45bfe66-Settings_-_Task_Triggers.jpg"
+    alt="Settings - Task Triggers"
+    style={{ maxWidth: '100%', height: 'auto', backgroundColor: '#dcbec5' }}
+  />
+</div>
+
 An issue trigger can be set up to automatically create a task/enquiry/complaint from an event. For example, if a visitor has a “brochure request” event (so an event gathered using [Create Event](ref:create-events)  from a website, where a visitor has submitted a web form) you can automatically create an enquiry for a user to follow up the request.
-[block:api-header]
-{
-  "title": "Creating a Trigger"
-}
-[/block]
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/e2592b4-Settings_-_Create_a_trigger.jpg",
-        "Settings - Create a trigger.jpg",
-        3840,
-        2160,
-        "#dfcdbe"
-      ],
-      "caption": ""
-    }
-  ]
-}
-[/block]
+### Creating a Trigger
 
-[block:callout]
-{
-  "type": "danger",
-  "body": "Issues are triggered when the event happens, they don't generate on the due date.\nThis means if you setup an issue trigger it will create issues in the future. \nPlease be certain that you want this to happen before setting."
-}
-[/block]
+<div style={{ textAlign: 'center' }}>
+  <img
+    src="https://files.readme.io/e2592b4-Settings_-_Create_a_trigger.jpg"
+    alt="Settings - Create a trigger"
+    style={{ maxWidth: '100%', height: 'auto', backgroundColor: '#dfcdbe' }}
+  />
+</div>
+
+> ❗ **Important**  
+> Issues are triggered when the event happens, they don't generate on the due date.  
+> This means if you setup an issue trigger it will create issues in the future.  
+> Please be certain that you want this to happen before setting.
+
 You can create multiple Issue Triggers each supporting different use cases. 
 
   * Title - title, supports variables
@@ -89,41 +68,33 @@ You can create multiple Issue Triggers each supporting different use cases.
 |    Booking – No Brand    | Y                             | N                            | N                            |
 |    Booking – Brand A     | Y                             | Y                            | N                            |
 |    Booking – Brand B     | Y                             | N                            | Y                            |
-[block:callout]
-{
-  "type": "info",
-  "title": "Booking Triggers",
-  "body": "If an issue is created from a booking trigger, the booking will automatically be attached to that issue"
-}
-[/block]
 
-[block:callout]
-{
-  "type": "success",
-  "title": "Enquiry detail",
-  "body": "Some extra fields can also be added to the enquiry triggered by and issue trigger when using the [Create Event](ref:create-events) endpoint. See the enquiry details section of that guide to find out how to do this."
-}
-[/block]
+> ℹ️ **Booking Triggers**  
+> If an issue is created from a booking trigger, the booking will automatically be attached to that issue.
 
-[block:api-header]
-{
-  "title": "Description Variables"
-}
-[/block]
+---
+
+> ✅ **Enquiry detail**  
+> Some extra fields can also be added to the enquiry triggered by an issue trigger when using the [Create Event](ref:create-events) endpoint.  
+> See the enquiry details section of that guide to find out how to do this.
+
+
+### Description Variables
+
 ## Events
 
 Variables are auto-generated values which can be used to display unique content associated with the issue.
 
 Any words wrapped in double curly braces will be treated as a variable. Variables are as below (please note that casing is important here)
 
-e.g. {{tags.yourMessage}}
+e.g. `{{tags.yourMessage}}`
 
 For trail.js events, you have the entire event and the entire visitor, the more interesting values are:
 
   * type
   * context
-  * details.<anything that was put into details> e.g. details.somedetails
-  * tags.<anything that was in tags>, e.g. tags.destination, ip, userAgent, sessionId, url
+  * `details.<anything` that was put into details> e.g. details.somedetails
+  * `tags.<anything that was in tags>`, e.g. tags.destination, ip, userAgent, sessionId, url
 
 ### Visitors on events
   * visitor.longId
@@ -144,21 +115,15 @@ For trail.js events, you have the entire event and the entire visitor, the more 
   * visitor.address.city
   * visitor.address.zipOrPostcode
   * visitor.address.countyProvince 
-[block:callout]
-{
-  "type": "warning",
-  "body": "The ones which aren't so nice to use are email, address and phone as they're stored in lists, so you'd have use a slightly different format. There is no guarantee that a visitor has a phone or an email address, this won't always work",
-  "title": "Visitor Email and Phone"
-}
-[/block]
 
-[block:callout]
-{
-  "type": "info",
-  "body": "We have not listed everything here, we flatten every field in the event and visitor, not all of them are useful for triggers.",
-  "title": "Other Variables"
-}
-[/block]
+> ⚠️ **Visitor Email and Phone**  
+> The ones which aren't so nice to use are email, address and phone as they're stored in lists, so you'd have to use a slightly different format.  
+> There is no guarantee that a visitor has a phone or an email address — this won't always work.
+
+
+> ℹ️ **Other Variables**  
+> We have not listed everything here — we flatten every field in the event and visitor, though not all of them are useful for triggers.
+
 ## Bookings
 
 For bookings, we have the entire booking object, some of the more interesting fields are:

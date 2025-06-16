@@ -10,45 +10,29 @@ metadata:
 next:
   description: ''
 ---
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/45bfe66-Settings_-_Task_Triggers.jpg",
-        "Settings - Task Triggers.jpg",
-        3840,
-        2160,
-        "#dcbec5"
-      ],
-      "caption": ""
-    }
-  ]
-}
-[/block]
-A task trigger can be setup to automatically create a task from an event. For example if a visitor has a “brochure request” event (so an event gathered using Trail.js from a website, where a visitor has submitted a web form) you can automatically create a task for a user to follow up the request.
-[block:api-header]
-{
-  "title": "Creating a Trigger"
-}
-[/block]
+<Image
+  alt="Settings - Task Triggers.jpg"
+  border={false}
+  src="https://files.readme.io/45bfe66-Settings_-_Task_Triggers.jpg"
+  width={3840}
+  height={2160}
+  backgroundColor="#dcbec5"
+/>
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/e2592b4-Settings_-_Create_a_trigger.jpg",
-        "Settings - Create a trigger.jpg",
-        3840,
-        2160,
-        "#dfcdbe"
-      ],
-      "caption": ""
-    }
-  ]
-}
-[/block]
+A task trigger can be setup to automatically create a task from an event. For example if a visitor has a “brochure request” event (so an event gathered using Trail.js from a website, where a visitor has submitted a web form) you can automatically create a task for a user to follow up the request.
+
+# Creating a Trigger
+
+<Image
+  alt="Settings - Create a trigger.jpg"
+  border={false}
+  caption=""
+  src="https://files.readme.io/e2592b4-Settings_-_Create_a_trigger.jpg"
+  width={3840}
+  height={2160}
+  backgroundColor="#dfcdbe"
+/>
+
 You can create multiple Task Triggers each supporting different use cases. Details in the create task can be static content or contain variables.
 
 Variables are auto-generated values which can be used to display unique content associated with the task.
@@ -100,11 +84,9 @@ details - A key-value array of event details with values.
 |    Booking – No Brand    | Y                             | N                            | N                            |
 |    Booking – Brand A     | Y                             | Y                            | N                            |
 |    Booking – Brand B     | Y                             | N                            | Y                            |
-[block:api-header]
-{
-  "title": "Description Variables"
-}
-[/block]
+
+# Description Variables
+
 ## Events
 
 For trail.js events, you have the entire event and the entire visitor,the more interesting values are:
@@ -128,21 +110,14 @@ For trail.js events, you have the entire event and the entire visitor,the more i
   * visitor.insuranceDetails
   * visitor.emailAddress[0].email
   * visitor.phone[0].number 
-[block:callout]
-{
-  "type": "warning",
-  "body": "The ones which aren't so nice to use are email, address and phone as they're stored in lists, so you'd have use a slightly different format. There is no guarantee that a visitor has a phone or an email address, this won't always work",
-  "title": "Visitor Email and Phone"
-}
-[/block]
+> ### ⚠️ Visitor Email and Phone
+>
+> The ones which aren't so nice to use are email, address and phone as they're stored in lists, so you'd have use a slightly different format. There is no guarantee that a visitor has a phone or an email address, this won't always work.
 
-[block:callout]
-{
-  "type": "info",
-  "body": "We have not listed everything here, we flatten every field in the event and visitor, not all of them are useful for triggers.",
-  "title": "Other Variables"
-}
-[/block]
+> ### ℹ️ Other Variables
+>
+> We have not listed everything here, we flatten every field in the event and visitor, not all of them are useful for triggers.
+
 ## Bookings
 
 For bookings, we have the entire booking object, some of the more interesting fields are:
